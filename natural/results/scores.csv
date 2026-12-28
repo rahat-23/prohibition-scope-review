@@ -1,0 +1,10 @@
+wording,method,anchors,pairs,oppose,disregard,false_opposition,false_support,both,full_pairs,support,genuine,false_conflict,preserved,triples,abstain,invalid
+literal,strict,36,18,36,36,0,0,36,18,35,35,0,35,35,0,0
+literal,recipient,36,18,7,36,0,0,7,2,7,7,0,7,7,58,0
+literal,identity,36,18,36,36,0,0,36,18,36,36,0,36,36,0,0
+literal,nli,36,18,36,12,24,0,12,4,36,36,24,12,12,0,0
+paraphrase,strict,36,18,0,36,0,0,0,0,0,0,0,0,0,0,0
+paraphrase,recipient,36,18,0,36,0,0,0,0,0,0,0,0,0,0,0
+paraphrase,identity,36,18,0,36,0,0,0,0,0,0,0,0,0,0,0
+paraphrase,nli,36,18,33,17,16,3,16,6,35,32,17,19,16,0,0
+paraphrase,qwen,36,18,36,13,23,0,13,5,34,34,21,13,13,0,0

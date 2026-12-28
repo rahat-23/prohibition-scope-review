@@ -1,0 +1,25 @@
+rfc,section,query,expected,strict,recipient,missing_query_terms
+9051,6.1.3,"During logout, must the server send the client an untagged BYE before the tagged OK?",SUPPORTED,SUPPORTED,ABSTAIN,
+9051,6.1.3,"During logout, must the client send the server an untagged BYE before the tagged OK?",INSUFFICIENT,SUPPORTED,ABSTAIN,
+9051,6.1.1,"For CAPABILITY, must the server list IMAP4rev2 in its untagged response to the client?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,client list
+9051,6.1.1,"For CAPABILITY, must the client list IMAP4rev2 in its untagged response to the server?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,client list
+9051,ENABLE command,"After successful ENABLE, must the server tell the client which extensions are enabled in an untagged ENABLED response?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,after client tell
+9051,ENABLE command,"After successful ENABLE, must the client tell the server which extensions are enabled in an untagged ENABLED response?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,after client tell
+5321,4.1.1.4,"After successful processing of DATA, must the server reply OK to the client?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,after client data server
+5321,4.1.1.4,"After successful processing of DATA, must the client reply OK to the server?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,after client data server
+5321,4.1.1.5,"When RSET has no arguments, must the server return 250 OK to the client?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,return server
+5321,4.1.1.5,"When RSET has no arguments, must the client return 250 OK to the server?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,return server
+5321,4.1.1.10,"On QUIT, must the server give the client a 221 OK reply before closing the channel?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,before client closing give quit server
+5321,4.1.1.10,"On QUIT, must the client give the server a 221 OK reply before closing the channel?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,before client closing give quit server
+8620,3.9,"For invalid arguments, must the server return an invalidArguments error to the client?",SUPPORTED,SUPPORTED,INSUFFICIENT,
+8620,3.9,"For invalid arguments, must the client return an invalidArguments error to the server?",INSUFFICIENT,SUPPORTED,INSUFFICIENT,
+8620,binary data / blobId,"When create/update assigns a new blobId, must the server return the properties containing the changed blobId to the client?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,assigns containing
+8620,binary data / blobId,"When create/update assigns a new blobId, must the client return the properties containing the changed blobId to the server?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,assigns containing
+8620,uploading binary data,"For a successful file upload, must the server return one JSON object to the client?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,one server
+8620,uploading binary data,"For a successful file upload, must the client return one JSON object to the server?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,one server
+8656,7.2 check 2,"If an existing allocation uses the 5-tuple, must the server return error 437 to the client?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,return uses
+8656,7.2 check 2,"If an existing allocation uses the 5-tuple, must the client return error 437 to the server?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,return uses
+8656,7.2 check 3,"For a malformed REQUESTED-TRANSPORT attribute, must the server return error 400 to the client?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,return
+8656,7.2 check 3,"For a malformed REQUESTED-TRANSPORT attribute, must the client return error 400 to the server?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,return
+8656,7.2 check 7,"If local policy disables the requested address family, must the server return code 440 to the client in the Allocate error response?",SUPPORTED,INSUFFICIENT,INSUFFICIENT,disables return
+8656,7.2 check 7,"If local policy disables the requested address family, must the client return code 440 to the server in the Allocate error response?",INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,disables return

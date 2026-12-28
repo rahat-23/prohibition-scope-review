@@ -1,0 +1,39 @@
+{
+  "model": "cross-encoder/nli-deberta-v3-small",
+  "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+  "files_sha256": {
+    "config.json": "885d0dceae8fa5c136da9209121ec9eb11160488e840de3bc1f29353674e5712",
+    "tokenizer.json": "5124ef2ead1a10a717703bc436de7f353da76d6340e4587719b42b1693707964",
+    "onnx/model.onnx": "59fd8dd78926e15907ab419303179e4196bdedd710e888773e2f0143fe430897"
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "onnxruntime": "1.32.0",
+  "tokenizers": "1.0.0",
+  "execution": "CPUExecutionProvider, sequential, 1 intra-op thread and 1 inter-op thread, deterministic compute",
+  "inputs": [
+    "input_ids",
+    "attention_mask"
+  ],
+  "order": [
+    "evidence",
+    "query"
+  ],
+  "batch_size": 1,
+  "input_sha256": "3a6d79917e90ebbef5fb8ab090ee3dc0cf7c8bd5ab742f609943aadf6dac2782",
+  "script_sha256": "7e15283bb7e94aaf642661d8da5a43e9edff00bdaa2043d1aaa5b3c1e8a065ad",
+  "output_sha256": "bde1bc13660d05c766e8e67ba327b4b6e61e98a382a899b4f741f79bf166cf49",
+  "n": 240,
+  "labels_in_logit_order": [
+    "contradiction",
+    "entailment",
+    "neutral"
+  ],
+  "map": {
+    "contradiction": "CONTRADICTED",
+    "entailment": "SUPPORTED",
+    "neutral": "INSUFFICIENT"
+  },
+  "decision": "argmax, first maximum",
+  "truncated": 0
+}

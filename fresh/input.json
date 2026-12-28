@@ -1,0 +1,86 @@
+[
+  {
+    "rfc": 9051,
+    "section": "6.1.3",
+    "evidence": "The LOGOUT command informs the server that the client is done with the connection. The server MUST send a BYE untagged response before the (tagged) OK response, and then close the network connection.",
+    "supported": "During logout, must the server send the client an untagged BYE before the tagged OK?",
+    "reversed": "During logout, must the client send the server an untagged BYE before the tagged OK?"
+  },
+  {
+    "rfc": 9051,
+    "section": "6.1.1",
+    "evidence": "The CAPABILITY command requests a listing of capabilities (e.g., extensions and/or modifications of server behavior) that the server supports. The server MUST send a single untagged CAPABILITY response with \"IMAP4rev2\" as one of the listed capabilities before the (tagged) OK response.",
+    "supported": "For CAPABILITY, must the server list IMAP4rev2 in its untagged response to the client?",
+    "reversed": "For CAPABILITY, must the client list IMAP4rev2 in its untagged response to the server?"
+  },
+  {
+    "rfc": 9051,
+    "section": "ENABLE command",
+    "evidence": "If the ENABLE command is successful, the server MUST send an untagged ENABLED response (Section 7.2.1), which includes all enabled extensions as specified above. The ENABLED response is sent even if no extensions were enabled.",
+    "supported": "After successful ENABLE, must the server tell the client which extensions are enabled in an untagged ENABLED response?",
+    "reversed": "After successful ENABLE, must the client tell the server which extensions are enabled in an untagged ENABLED response?"
+  },
+  {
+    "rfc": 5321,
+    "section": "4.1.1.4",
+    "evidence": "If the processing is successful, the receiver MUST send an OK reply. If the processing fails, the receiver MUST send a failure reply.",
+    "supported": "After successful processing of DATA, must the server reply OK to the client?",
+    "reversed": "After successful processing of DATA, must the client reply OK to the server?"
+  },
+  {
+    "rfc": 5321,
+    "section": "4.1.1.5",
+    "evidence": "The receiver MUST send a \"250 OK\" reply to a RSET command with no arguments. A reset command may be issued by the client at any time.",
+    "supported": "When RSET has no arguments, must the server return 250 OK to the client?",
+    "reversed": "When RSET has no arguments, must the client return 250 OK to the server?"
+  },
+  {
+    "rfc": 5321,
+    "section": "4.1.1.10",
+    "evidence": "This command specifies that the receiver MUST send a \"221 OK\" reply, and then close the transmission channel.",
+    "supported": "On QUIT, must the server give the client a 221 OK reply before closing the channel?",
+    "reversed": "On QUIT, must the client give the server a 221 OK reply before closing the channel?"
+  },
+  {
+    "rfc": 8620,
+    "section": "3.9",
+    "evidence": "As always, the server must be strict about data received from the client. Arguments need to be checked for validity; a malicious user could attempt to find an exploit through the API. In case of invalid arguments (unknown/insufficient/wrong type for data, etc.), the method MUST return an \"invalidArguments\" error and terminate.",
+    "supported": "For invalid arguments, must the server return an invalidArguments error to the client?",
+    "reversed": "For invalid arguments, must the client return an invalidArguments error to the server?"
+  },
+  {
+    "rfc": 8620,
+    "section": "binary data / blobId",
+    "evidence": "When the client uses a blobId in a create/update, the server MAY assign a new blobId to refer to the same binary data within the new/updated object. If it does so, it MUST return any properties that contain a changed blobId in the created/updated response, so the client gets the new ids.",
+    "supported": "When create/update assigns a new blobId, must the server return the properties containing the changed blobId to the client?",
+    "reversed": "When create/update assigns a new blobId, must the client return the properties containing the changed blobId to the server?"
+  },
+  {
+    "rfc": 8620,
+    "section": "uploading binary data",
+    "evidence": "To upload a file, the client submits an authenticated POST request to the file upload resource. A successful request MUST return a single JSON object with the following properties as the response:",
+    "supported": "For a successful file upload, must the server return one JSON object to the client?",
+    "reversed": "For a successful file upload, must the client return one JSON object to the server?"
+  },
+  {
+    "rfc": 8656,
+    "section": "7.2 check 2",
+    "evidence": "The server checks if the 5-tuple is currently in use by an existing allocation. If yes, the server rejects the request with a 437 (Allocation Mismatch) error. The response (either success or error) is sent back to the client on the 5-tuple.",
+    "supported": "If an existing allocation uses the 5-tuple, must the server return error 437 to the client?",
+    "reversed": "If an existing allocation uses the 5-tuple, must the client return error 437 to the server?"
+  },
+  {
+    "rfc": 8656,
+    "section": "7.2 check 3",
+    "evidence": "The server checks if the request contains a REQUESTED-TRANSPORT attribute. If the REQUESTED-TRANSPORT attribute is not included or is malformed, the server rejects the request with a 400 (Bad Request) error. The response (either success or error) is sent back to the client on the 5-tuple.",
+    "supported": "For a malformed REQUESTED-TRANSPORT attribute, must the server return error 400 to the client?",
+    "reversed": "For a malformed REQUESTED-TRANSPORT attribute, must the client return error 400 to the server?"
+  },
+  {
+    "rfc": 8656,
+    "section": "7.2 check 7",
+    "evidence": "If the server does not support the address family requested by the client in REQUESTED-ADDRESS-FAMILY, or if the allocation of the requested address family is disabled by local policy, it MUST generate an Allocate error response, and it MUST include an ERROR-CODE attribute with the 440 (Address Family not Supported) response code. The response (either success or error) is sent back to the client on the 5-tuple.",
+    "supported": "If local policy disables the requested address family, must the server return code 440 to the client in the Allocate error response?",
+    "reversed": "If local policy disables the requested address family, must the client return code 440 to the server in the Allocate error response?"
+  }
+]

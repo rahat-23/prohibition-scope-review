@@ -1,0 +1,6 @@
+subset,n,initial_support,genuine_conflict,other_supported,support_preserved,complete,complete_same_order,complete_changed_order
+all,24,16,12,4,4,0,0,0
+action,12,8,5,3,3,0,0,0
+roles,12,8,7,1,1,0,0,0
+Assess,12,12,12,0,0,0,0,0
+Does,12,4,0,4,4,0,0,0

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.xlsx
+*.xls
+*.env
+.env
+.DS_Store
+.venv/
+*.gguf
+*.onnx
+*.safetensors
+.ipynb_checkpoints/
+natural/work/
+Author_only/
+review/responses.csv
+fresh/RFC_Author_Check*

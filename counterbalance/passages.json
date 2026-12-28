@@ -1,0 +1,30 @@
+[
+  {
+    "source": "RFC 9051",
+    "locator": "archived plain-text lines 1449-1452",
+    "passage": "To send a zero-length initial response, the client MUST send a single pad character (\"=\"). This indicates that the response is present, but it is a zero-length string.",
+    "actor": "client",
+    "template": "For a zero-length initial response, must the {a} send the {b} one equals sign?"
+  },
+  {
+    "source": "RFC 9051",
+    "locator": "archived plain-text lines 722-726",
+    "passage": "If the client requests the logout state, the server MUST send an untagged BYE response and a tagged OK response to the LOGOUT command before the server closes the connection; and the client MUST read the tagged OK response to the LOGOUT command before the client closes the connection.",
+    "actor": "server",
+    "template": "On client-requested logout, must the {a} send the {b} both the BYE and OK responses before closing the connection?"
+  },
+  {
+    "source": "RFC 8656",
+    "locator": "archived plain-text lines 1887-1893",
+    "passage": "The client who wishes to install or refresh one or more permissions can send a CreatePermission request to the server. When forming a CreatePermission request, the client MUST include at least one XOR-PEER-ADDRESS attribute and MAY include more than one such attribute.",
+    "actor": "client",
+    "template": "Must the {a} include at least one XOR-PEER-ADDRESS in a CreatePermission request to the {b}?"
+  },
+  {
+    "source": "RFC 8656",
+    "locator": "7.2 check 7",
+    "passage": "If the server does not support the address family requested by the client in REQUESTED-ADDRESS-FAMILY, or if the allocation of the requested address family is disabled by local policy, it MUST generate an Allocate error response, and it MUST include an ERROR-CODE attribute with the 440 (Address Family not Supported) response code. The response (either success or error) is sent back to the client on the 5-tuple.",
+    "actor": "server",
+    "template": "If local policy disables the requested address family, must the {a} return code 440 to the {b} in the Allocate error response?"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+  "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+  "quantization": "Q4_K_M",
+  "sha256": {
+    "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+    "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+  },
+  "arm": "direct",
+  "decision": "greedy canonical first token",
+  "head_ids": {
+    "35": "D",
+    "34": "C",
+    "33": "B",
+    "32": "A"
+  },
+  "evidence_id": "position",
+  "verdict": {
+    "D": "SUPPORTED",
+    "C": "CONTRADICTED",
+    "B": "INSUFFICIENT",
+    "A": "CONFLICT"
+  },
+  "labels": {
+    "D": [
+      35
+    ],
+    "C": [
+      34
+    ],
+    "B": [
+      33
+    ],
+    "A": [
+      32
+    ]
+  },
+  "protocol": {
+    "system": "Judge a proposed positive requirement using only the supplied evidence.\nA clause applies only if it governs the same behavior or property, including the affected parties, objects and conditions where specified. Consider equivalent wording. Ignore restrictions that govern another duty.\nUse SUPPORTED if at least one clause requires the proposed behavior and none prohibits it. Use CONTRADICTED if at least one clause prohibits it and none requires it. Use INSUFFICIENT if no clause establishes or prohibits it. Use CONFLICT if the evidence both requires and prohibits the proposed behavior under the same conditions.\nAnswer with exactly one letter. Use the following mapping.\nA = CONFLICT\nB = INSUFFICIENT\nC = CONTRADICTED\nD = SUPPORTED",
+    "itemwise": "Read the proposed requirement and the evidence. Select A, B, C or D."
+  },
+  "template": "<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n",
+  "settings": {
+    "temperature": 0,
+    "top_k": 0,
+    "top_p": 1.0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "seed": 0,
+    "n_predict": 1,
+    "stream": false,
+    "grammar": "root ::= <[35]> | <[34]> | <[33]> | <[32]>",
+    "return_tokens": true,
+    "cache_prompt": true
+  },
+  "flags": [
+    "--offline",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "[loopback port]",
+    "--no-ui",
+    "--no-warmup",
+    "-ngl",
+    "0",
+    "--parallel",
+    "1",
+    "--cache-prompt",
+    "--cache-ram",
+    "64",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "3",
+    "--threads-batch",
+    "3",
+    "--poll",
+    "0",
+    "--poll-batch",
+    "0",
+    "--batch-size",
+    "512",
+    "--ubatch-size",
+    "512"
+  ],
+  "build": "version: 1.2.0-dev (build 13638, commit cbe12fcef)\nbuilt with GNU 11.4.0 for Linux x86_64",
+  "llama_server_sha256": "70ed81e32ded506c82d4a8681719333684382f4cc65d6d5c8a459663d8871357",
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "input_sha256": "46a9ae413984c25c0ec9f847963123c8006710200ce1c1628348a328c84fbc13",
+  "input_count": 72,
+  "canonical_inputs_sha256": "01b1fdd5ea256b57ee2bbc032240c2cecc09490439e56b8bfe59c826dfbf9414",
+  "script_sha256": "3547d3ecfe5245abd8c44bee1072cc97cdfc0a3ba8b10a9bad04556c79d1bbb9",
+  "started_utc": "2026-12-27T20:30:50.493432+00:00"
+}

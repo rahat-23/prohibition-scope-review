@@ -1,0 +1,11 @@
+run,method,mask,items_dropped,changed,correct,exact_sets,complete
+initial,Qwen items,none,0,0,88,88,2
+initial,Phi items,none,0,0,69,69,0
+free,Qwen items,none,0,0,136,136,6
+free,Phi items,none,0,0,69,69,0
+fixed,Qwen items,none,0,0,136,136,6
+fixed,Qwen items,reference,48,48,172,172,28
+fixed,Qwen items,all_negative,96,96,124,124,0
+fixed,Phi items,none,0,0,125,125,0
+fixed,Phi items,reference,48,48,161,161,17
+fixed,Phi items,all_negative,96,96,113,113,0

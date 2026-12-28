@@ -1,0 +1,8 @@
+method_id,n_correct,n_invalid,n_base_groups_all_correct,macro_f1_four_classes
+Qwen/Qwen2.5-7B-Instruct/direct_status,74,109,0,0.2906730259671436
+Qwen/Qwen2.5-7B-Instruct/itemwise,88,96,2,0.46522556390977443
+baseline/always_supported,84,0,0,0.15217391304347827
+baseline/strict_token,154,0,12,0.7926157697121402
+microsoft/Phi-3.5-mini-instruct/direct_status,114,0,1,0.5359554472676644
+microsoft/Phi-3.5-mini-instruct/itemwise,69,95,0,0.4794274524371165
+reference/authored_grammar_reference,192,0,48,1.0

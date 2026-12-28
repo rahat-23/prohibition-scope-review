@@ -1,0 +1,7 @@
+method,editions,documents,duties,pairs,support,oppose,disregard,false_opposition,false_support,both,pairs_both,true_conflict,false_conflict,preserved,lost_to_conflict,triples,pairs_triples,exact,pairs_exact
+nli,all,8,24,12,24,24,13,10,1,13,3,24,10,14,10,14,4,13,3
+nli,shared,5,14,7,14,14,7,6,1,7,1,14,6,8,6,8,2,7,1
+nli,additional,3,10,5,10,10,6,4,0,6,2,10,4,6,4,6,2,6,2
+identity,all,8,24,12,24,24,24,0,0,24,12,24,0,24,0,24,12,24,12
+identity,shared,5,14,7,14,14,14,0,0,14,7,14,0,14,0,14,7,14,7
+identity,additional,3,10,5,10,10,10,0,0,10,5,10,0,10,0,10,5,10,5

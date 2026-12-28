@@ -1,0 +1,1 @@
+Compare this ONE evidence statement with the proposed requirement. Return exactly one of: SUPPORT, OPPOSE, IRRELEVANT.

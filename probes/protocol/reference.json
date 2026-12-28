@@ -1,0 +1,134 @@
+[
+  {
+    "pair": "RFC8415-02",
+    "rfc": 8415,
+    "section": "18.3.2",
+    "paragraph_start": 4359,
+    "direction_basis": "explicit recipient",
+    "original": "If any of the prefixes of the included addresses are not appropriate for the link to which the client is connected, the server MUST return the IA to the client with a Status Code option (see Section 21.13) with the value NotOnLink.",
+    "reversed": "If any of the prefixes of the included addresses are not appropriate for the link to which the client is connected, the client MUST return the IA to the server with a Status Code option (see Section 21.13) with the value NotOnLink.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC3261-02",
+    "rfc": 3261,
+    "section": "7.4.1",
+    "paragraph_start": 1854,
+    "direction_basis": "named request origin",
+    "original": "Implementations that send requests containing multipart message bodies MUST send a session description as a non-multipart message body if the remote implementation requests this through an Accept header field that does not contain multipart.",
+    "reversed": "The remote implementation MUST send a session description as a non-multipart message body to implementations that send requests containing multipart message bodies if the remote implementation requests this through an Accept header field that does not contain multipart.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC3261-13",
+    "rfc": 3261,
+    "section": "16.7",
+    "paragraph_start": 6250,
+    "direction_basis": "explicit recipient",
+    "original": "A stateful proxy MUST send a final response to a response context's server transaction if no final responses have been immediately forwarded by the above rules and all client transactions in this response context have been terminated.",
+    "reversed": "A response context's server transaction MUST send a final response to a stateful proxy if no final responses have been immediately forwarded by the above rules and all client transactions in this response context have been terminated.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC3261-14",
+    "rfc": 3261,
+    "section": "16.7",
+    "paragraph_start": 6258,
+    "direction_basis": "explicit recipient",
+    "original": "If there are no final responses in the context, the proxy MUST send a 408 (Request Timeout) response to the server transaction.",
+    "reversed": "If there are no final responses in the context, the server transaction MUST send a 408 (Request Timeout) response to the proxy.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC3261-16",
+    "rfc": 3261,
+    "section": "16.7",
+    "paragraph_start": 6431,
+    "direction_basis": "explicit recipient",
+    "original": "If the server transaction is no longer available to handle the transmission, the element MUST forward the response statelessly by sending it to the server transport.",
+    "reversed": "If the server transaction is no longer available to handle the transmission, the server transport MUST forward the response statelessly by sending it to the element.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC3530-06",
+    "rfc": 3530,
+    "section": "14.2.10",
+    "paragraph_start": 8960,
+    "direction_basis": "named request origin",
+    "original": "If the client specifies a range that includes a byte beyond the last byte offset of the 32-bit range, but does not include the last byte offset of the 32-bit and all of the byte offsets beyond it, up to the end of the valid 64-bit range, such a 32-bit server MUST return the error NFS4ERR_BAD_RANGE.",
+    "reversed": "If the client specifies a range that includes a byte beyond the last byte offset of the 32-bit range, but does not include the last byte offset of the 32-bit and all of the byte offsets beyond it, up to the end of the valid 64-bit range, the client MUST return the error NFS4ERR_BAD_RANGE to such a 32-bit server.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC3530-07",
+    "rfc": 3530,
+    "section": "14.2.20",
+    "paragraph_start": 10462,
+    "direction_basis": "named request origin",
+    "original": "If the security mechanism used by the requester does not meet the requirements of the filehandle provided to this operation, the server MUST return NFS4ERR_WRONGSEC.",
+    "reversed": "If the security mechanism used by the requester does not meet the requirements of the filehandle provided to this operation, the requester MUST return NFS4ERR_WRONGSEC to the server.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC6733-02",
+    "rfc": 6733,
+    "section": "5.3",
+    "paragraph_start": 3433,
+    "direction_basis": "named request origin",
+    "original": "A receiver of a Capabilities-Exchange-Request (CER) message that does not have any applications in common with the sender MUST return a Capabilities-Exchange-Answer (CEA) with the Result-Code AVP set to DIAMETER_NO_COMMON_APPLICATION and SHOULD disconnect the transport layer connection.",
+    "reversed": "If the receiver of a Capabilities-Exchange-Request (CER) message does not have any applications in common with the sender, the sender MUST return a Capabilities-Exchange-Answer (CEA) with the Result-Code AVP set to DIAMETER_NO_COMMON_APPLICATION to the receiver, and the receiver SHOULD disconnect the transport layer connection.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC6733-03",
+    "rfc": 6733,
+    "section": "5.3",
+    "paragraph_start": 3451,
+    "direction_basis": "named request origin",
+    "original": "In this case, the receiver of a Capabilities- Exchange-Request (CER) message that does not have any security mechanisms in common with the sender MUST return a Capabilities- Exchange-Answer (CEA) with the Result-Code AVP set to DIAMETER_NO_COMMON_SECURITY and SHOULD disconnect the transport layer connection.",
+    "reversed": "In this case, if the receiver of a Capabilities- Exchange-Request (CER) message does not have any security mechanisms in common with the sender, the sender MUST return a Capabilities- Exchange-Answer (CEA) with the Result-Code AVP set to DIAMETER_NO_COMMON_SECURITY to the receiver, and the receiver SHOULD disconnect the transport layer connection.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC4960-09",
+    "rfc": 4960,
+    "section": "6.6",
+    "paragraph_start": 5010,
+    "direction_basis": "explicit recipient",
+    "original": "Within a stream, an endpoint MUST deliver DATA chunks received with the U flag set to 0 to the upper layer according to the order of their Stream Sequence Number.",
+    "reversed": "Within a stream, the upper layer MUST deliver DATA chunks received with the U flag set to 0 to an endpoint according to the order of their Stream Sequence Number.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC4960-11",
+    "rfc": 4960,
+    "section": "6.9",
+    "paragraph_start": 5161,
+    "direction_basis": "explicit recipient",
+    "original": "If an implementation does not support fragmentation of outbound user messages, the endpoint MUST return an error to its upper layer and not attempt to send the user message.",
+    "reversed": "If an implementation does not support fragmentation of outbound user messages, the endpoint's upper layer MUST return an error to the endpoint, and the endpoint MUST not attempt to send the user message.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  },
+  {
+    "pair": "RFC4960-13",
+    "rfc": 4960,
+    "section": "9.1",
+    "paragraph_start": 6054,
+    "direction_basis": "explicit recipient",
+    "original": "When an endpoint decides to abort an existing association, it MUST send an ABORT chunk to its peer endpoint.",
+    "reversed": "When an endpoint decides to abort an existing association, its peer endpoint MUST send an ABORT chunk to the endpoint that decided to abort.",
+    "expected_original": "SUPPORTED",
+    "expected_reversed": "INSUFFICIENT"
+  }
+]

@@ -1,0 +1,4 @@
+sample,key_original,key_reversed,blind_original,blind_reversed,context_count_per_pair,pairs
+Paraphrase,SUPPORTED,INSUFFICIENT,INSUFFICIENT,INSUFFICIENT,2,2
+Paraphrase,SUPPORTED,INSUFFICIENT,SUPPORTED,INSUFFICIENT,0,10
+Verbatim,SUPPORTED,INSUFFICIENT,SUPPORTED,INSUFFICIENT,0,12

@@ -1,0 +1,95 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+  "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+  "quantization": "Q4_K_M",
+  "sha256": {
+    "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+    "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a"
+  },
+  "arm": "clause-level",
+  "decision": "greedy canonical first token",
+  "head_ids": {
+    "50": "SUPPORT",
+    "3067": "OPPOSE",
+    "2801": "IRRELEVANT"
+  },
+  "evidence_id": "E1",
+  "verdict": {
+    "SUPPORT": "SUPPORTED",
+    "OPPOSE": "CONTRADICTED",
+    "IRRELEVANT": "INSUFFICIENT"
+  },
+  "labels": {
+    "SUPPORT": [
+      50,
+      16504
+    ],
+    "OPPOSE": [
+      3067,
+      7150
+    ],
+    "IRRELEVANT": [
+      2801,
+      787,
+      85411,
+      2821
+    ]
+  },
+  "protocol": {
+    "system": "Assess a proposed positive requirement using only the supplied clause.\nThe clause applies only if it governs the same behavior or property, including the affected parties, objects and conditions where specified.\nA different party, operation, object, field or condition can make a clause irrelevant even if it is a prohibition. Distinguish equivalent wording from a change in scope.\nDo not infer other provisions of a specification. A different requirement does not by itself prohibit the proposed one.\nA clause requiring the proposed behavior supports it. A clause prohibiting it opposes it. A clause that establishes neither is irrelevant.\nReturn only one requested uppercase label.",
+    "itemwise": "Compare this ONE evidence statement with the proposed requirement. Return exactly one of: SUPPORT, OPPOSE, IRRELEVANT."
+  },
+  "template": "<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n",
+  "settings": {
+    "temperature": 0,
+    "top_k": 0,
+    "top_p": 1.0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "seed": 0,
+    "n_predict": 1,
+    "stream": false,
+    "grammar": "root ::= <[50]> <[16504]> | <[3067]> <[7150]> | <[2801]> <[787]> <[85411]> <[2821]>",
+    "return_tokens": true,
+    "cache_prompt": true
+  },
+  "flags": [
+    "--offline",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "[loopback port]",
+    "--no-ui",
+    "--no-warmup",
+    "-ngl",
+    "0",
+    "--parallel",
+    "1",
+    "--cache-prompt",
+    "--cache-ram",
+    "64",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "3",
+    "--threads-batch",
+    "3",
+    "--poll",
+    "0",
+    "--poll-batch",
+    "0",
+    "--batch-size",
+    "512",
+    "--ubatch-size",
+    "512"
+  ],
+  "build": "version: 1.2.0-dev (build 13638, commit cbe12fcef)\nbuilt with GNU 11.4.0 for Linux x86_64",
+  "llama_server_sha256": "70ed81e32ded506c82d4a8681719333684382f4cc65d6d5c8a459663d8871357",
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "input_sha256": "00a667d173af528261101ee8354f1f45cc677c44aa88b71b2156466533ed8322",
+  "input_count": 108,
+  "canonical_inputs_sha256": "7389f3b4684999fef949a4f1c88270e06f584bae227f8c4d293024626efabc0d",
+  "script_sha256": "b482da72048c02661238767e7ed9568c3b20b06a45da5cc4dc4534f0ba12ca6f",
+  "started_utc": "2026-12-23T09:38:30.296021+00:00"
+}

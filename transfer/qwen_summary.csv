@@ -1,0 +1,10 @@
+method,editions,duties,initial,genuine,false_conflict,preserved,triples,pairs_triples,exact,pairs_exact
+clause,all,24,24,24,6,18,18,7,17,6
+clause,shared,14,14,14,6,8,8,2,7,1
+clause,additional,10,10,10,0,10,10,5,10,5
+forward,all,24,24,24,0,24,24,12,,
+forward,shared,14,14,14,0,14,14,7,,
+forward,additional,10,10,10,0,10,10,5,,
+reverse,all,24,24,18,0,24,18,7,,
+reverse,shared,14,14,9,0,14,9,3,,
+reverse,additional,10,10,9,0,10,9,4,,

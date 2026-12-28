@@ -1,0 +1,6 @@
+Assess a proposed positive requirement using only the supplied clause.
+The clause applies only if it governs the same behavior or property, including the affected parties, objects and conditions where specified.
+A different party, operation, object, field or condition can make a clause irrelevant even if it is a prohibition. Distinguish equivalent wording from a change in scope.
+Do not infer other provisions of a specification. A different requirement does not by itself prohibit the proposed one.
+A clause requiring the proposed behavior supports it. A clause prohibiting it opposes it. A clause that establishes neither is irrelevant.
+Return only one requested uppercase label.

@@ -1,0 +1,3 @@
+metric,n,rank,keep,ignore,both
+Jaccard,36,36,32,27,23
+NLI contradiction probability,36,35,29,27,20

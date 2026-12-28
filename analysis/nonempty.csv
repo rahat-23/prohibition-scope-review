@@ -1,0 +1,18 @@
+run,method,SUPPORTED,CONTRADICTED,CONFLICT,INSUFFICIENT,INVALID
+fixed,Phi direct,18,17,13,0,0
+fixed,Phi items,13,18,12,5,0
+fixed,Qwen direct,10,28,0,10,0
+fixed,Qwen items,8,12,12,16,0
+free,Phi direct,18,17,13,0,0
+free,Phi items,1,17,3,5,22
+free,Qwen direct,10,28,0,10,0
+free,Qwen items,8,12,12,16,0
+initial,Phi direct,18,17,13,0,0
+initial,Phi items,1,17,3,5,22
+initial,Qwen direct,9,0,0,2,37
+initial,Qwen items,8,0,0,8,32
+initial,always_supported,48,0,0,0,0
+initial,authored_grammar_reference,0,0,0,48,0
+initial,strict_token,14,12,0,22,0
+posthoc,polarity_only,24,12,12,0,0
+posthoc,recipient,2,0,0,46,0

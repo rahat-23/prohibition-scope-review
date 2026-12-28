@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this replication package alongside the associated manuscript."
+title: "A Contrastive Test for Misapplied Prohibitions in Automated Requirements Review"
+type: software
+authors:
+  - family-names: Izhar
+    given-names: Rahat
+  - family-names: Bhatti
+    given-names: Shahid Nazir

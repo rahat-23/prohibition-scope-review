@@ -1,0 +1,18 @@
+run,method,n,initial_support,genuine_conflict,support_preserved,complete,complete_same_order_9,complete_changed_order_15
+fixed,Phi direct,24,24,21,4,2,0,2
+fixed,Phi items,24,24,24,0,0,0,0
+fixed,Qwen direct,24,24,0,0,0,0,0
+fixed,Qwen items,24,24,24,0,0,0,0
+free,Phi direct,24,24,21,4,2,0,2
+free,Phi items,24,7,7,0,0,0,0
+free,Qwen direct,24,24,0,0,0,0,0
+free,Qwen items,24,24,24,0,0,0,0
+initial,Phi direct,24,24,21,4,2,0,2
+initial,Phi items,24,7,7,0,0,0,0
+initial,Qwen direct,24,24,0,0,0,0,0
+initial,Qwen items,24,24,4,0,0,0,0
+initial,always_supported,24,24,0,24,0,0,0
+initial,authored_grammar_reference,24,24,24,24,24,9,15
+initial,strict_token,24,24,24,12,12,5,7
+posthoc,polarity_only,24,24,24,0,0,0,0
+posthoc,recipient,24,24,24,24,24,9,15

@@ -1,0 +1,11 @@
+family,method,pairs,complete
+role,strict,16,4
+role,recipient,16,16
+condition,strict,16,16
+condition,recipient,16,16
+action,strict,16,16
+action,recipient,16,16
+evidence replacement,strict,16,16
+evidence replacement,recipient,16,16
+RFC,strict,4,0
+RFC,recipient,4,1

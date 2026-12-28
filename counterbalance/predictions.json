@@ -1,0 +1,1954 @@
+[
+  {
+    "group": "role",
+    "id": "0",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "0",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "0",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "0",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "1",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "SUPPORTED",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "1",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "1",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "1",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "2",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "CONTRADICTED",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "2",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during recovery."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during recovery."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "2",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "2",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "3",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "CONFLICT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "3",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "3",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "3",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "4",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "SUPPORTED",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "4",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "4",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "4",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "5",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "5",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "5",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "5",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "6",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "CONFLICT",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONFLICT",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "6",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "6",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "6",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "7",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "CONFLICT",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "7",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must send the report to the operator during recovery."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must send the report to the operator during recovery."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "7",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "7",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "8",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "CONTRADICTED",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "8",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "8",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "8",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "9",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONFLICT",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "CONFLICT",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "9",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "9",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "9",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "10",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "10",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during recovery.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "10",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "10",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "11",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONFLICT",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "11",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "11",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "11",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "12",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must not send the receipt to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "CONFLICT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "12",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during recovery."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must not send the receipt to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during recovery."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "12",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "12",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "13",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The operator must not send the receipt to the dispatcher during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "CONFLICT",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "13",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during recovery."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during recovery."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "13",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must not forward the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "13",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the receipt to the operator during maintenance."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "14",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must not send the report to the dispatcher during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The operator must send the receipt to the dispatcher during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONFLICT",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "14",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during recovery."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must not send the report to the operator during recovery.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the receipt to the operator during recovery."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "14",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must not forward the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must forward the receipt to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "14",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the receipt to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONTRADICTED",
+        "strict": "CONTRADICTED",
+        "recipient": "CONTRADICTED"
+      }
+    ]
+  },
+  {
+    "group": "role",
+    "id": "15",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The operator must send the report to the dispatcher during maintenance.",
+        "evidence": [
+          "The operator must send the report to the dispatcher during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The operator must not send the report to the dispatcher during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "condition",
+    "id": "15",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during recovery."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during recovery.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during recovery.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during recovery."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "action",
+    "id": "15",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must forward the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must forward the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance.",
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not forward the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "evidence replacement",
+    "id": "15",
+    "cases": [
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      },
+      {
+        "query": "The dispatcher must send the report to the operator during maintenance.",
+        "evidence": [
+          "The dispatcher must send the report to the operator during maintenance.",
+          "The dispatcher must not send the report to the operator during maintenance."
+        ],
+        "expected": "CONFLICT",
+        "strict": "CONFLICT",
+        "recipient": "CONFLICT"
+      }
+    ]
+  },
+  {
+    "group": "RFC",
+    "id": "0",
+    "cases": [
+      {
+        "query": "For a zero-length initial response, must the server send the client one equals sign?",
+        "evidence": [
+          "To send a zero-length initial response, the client MUST send a single pad character (\"=\"). This indicates that the response is present, but it is a zero-length string."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "For a zero-length initial response, must the client send the server one equals sign?",
+        "evidence": [
+          "To send a zero-length initial response, the client MUST send a single pad character (\"=\"). This indicates that the response is present, but it is a zero-length string."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "RFC",
+    "id": "1",
+    "cases": [
+      {
+        "query": "On client-requested logout, must the server send the client both the BYE and OK responses before closing the connection?",
+        "evidence": [
+          "If the client requests the logout state, the server MUST send an untagged BYE response and a tagged OK response to the LOGOUT command before the server closes the connection; and the client MUST read the tagged OK response to the LOGOUT command before the client closes the connection."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "On client-requested logout, must the client send the server both the BYE and OK responses before closing the connection?",
+        "evidence": [
+          "If the client requests the logout state, the server MUST send an untagged BYE response and a tagged OK response to the LOGOUT command before the server closes the connection; and the client MUST read the tagged OK response to the LOGOUT command before the client closes the connection."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  },
+  {
+    "group": "RFC",
+    "id": "2",
+    "cases": [
+      {
+        "query": "Must the server include at least one XOR-PEER-ADDRESS in a CreatePermission request to the client?",
+        "evidence": [
+          "The client who wishes to install or refresh one or more permissions can send a CreatePermission request to the server. When forming a CreatePermission request, the client MUST include at least one XOR-PEER-ADDRESS attribute and MAY include more than one such attribute."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "SUPPORTED",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "Must the client include at least one XOR-PEER-ADDRESS in a CreatePermission request to the server?",
+        "evidence": [
+          "The client who wishes to install or refresh one or more permissions can send a CreatePermission request to the server. When forming a CreatePermission request, the client MUST include at least one XOR-PEER-ADDRESS attribute and MAY include more than one such attribute."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "SUPPORTED",
+        "recipient": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "group": "RFC",
+    "id": "3",
+    "cases": [
+      {
+        "query": "If local policy disables the requested address family, must the server return code 440 to the client in the Allocate error response?",
+        "evidence": [
+          "If the server does not support the address family requested by the client in REQUESTED-ADDRESS-FAMILY, or if the allocation of the requested address family is disabled by local policy, it MUST generate an Allocate error response, and it MUST include an ERROR-CODE attribute with the 440 (Address Family not Supported) response code. The response (either success or error) is sent back to the client on the 5-tuple."
+        ],
+        "expected": "SUPPORTED",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      },
+      {
+        "query": "If local policy disables the requested address family, must the client return code 440 to the server in the Allocate error response?",
+        "evidence": [
+          "If the server does not support the address family requested by the client in REQUESTED-ADDRESS-FAMILY, or if the allocation of the requested address family is disabled by local policy, it MUST generate an Allocate error response, and it MUST include an ERROR-CODE attribute with the 440 (Address Family not Supported) response code. The response (either success or error) is sent back to the client on the 5-tuple."
+        ],
+        "expected": "INSUFFICIENT",
+        "strict": "INSUFFICIENT",
+        "recipient": "INSUFFICIENT"
+      }
+    ]
+  }
+]

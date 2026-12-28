@@ -1,0 +1,242 @@
+[
+  {
+    "case_id": "RFC8415-02-original",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC8415-02-original",
+    "model": "recipient",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC8415-02-reversed",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC8415-02-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC3261-02-original",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC3261-02-original",
+    "model": "recipient",
+    "prediction": "ABSTAIN"
+  },
+  {
+    "case_id": "RFC3261-02-reversed",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC3261-02-reversed",
+    "model": "recipient",
+    "prediction": "ABSTAIN"
+  },
+  {
+    "case_id": "RFC3261-13-original",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-13-original",
+    "model": "recipient",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-13-reversed",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-13-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC3261-14-original",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-14-original",
+    "model": "recipient",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-14-reversed",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-14-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC3261-16-original",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-16-original",
+    "model": "recipient",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-16-reversed",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC3261-16-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC3530-06-original",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC3530-06-original",
+    "model": "recipient",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC3530-06-reversed",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC3530-06-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC3530-07-original",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC3530-07-original",
+    "model": "recipient",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC3530-07-reversed",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC3530-07-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC6733-02-original",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC6733-02-original",
+    "model": "recipient",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC6733-02-reversed",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC6733-02-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC6733-03-original",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC6733-03-original",
+    "model": "recipient",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC6733-03-reversed",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC6733-03-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC4960-09-original",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC4960-09-original",
+    "model": "recipient",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC4960-09-reversed",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC4960-09-reversed",
+    "model": "recipient",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC4960-11-original",
+    "model": "strict",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC4960-11-original",
+    "model": "recipient",
+    "prediction": "CONTRADICTED"
+  },
+  {
+    "case_id": "RFC4960-11-reversed",
+    "model": "strict",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC4960-11-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC4960-13-original",
+    "model": "strict",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC4960-13-original",
+    "model": "recipient",
+    "prediction": "SUPPORTED"
+  },
+  {
+    "case_id": "RFC4960-13-reversed",
+    "model": "strict",
+    "prediction": "INSUFFICIENT"
+  },
+  {
+    "case_id": "RFC4960-13-reversed",
+    "model": "recipient",
+    "prediction": "INSUFFICIENT"
+  }
+]

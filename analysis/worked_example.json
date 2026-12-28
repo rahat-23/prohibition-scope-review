@@ -1,0 +1,16 @@
+[
+  {
+    "source": "RFC 8415, section 18.3.3",
+    "query": "If the server is unable to perform this test, must the server send a Reply to the client?",
+    "evidence": "When the server receives a Confirm message, the server determines whether the addresses in the Confirm message are appropriate for the link to which the client is attached. If all of the addresses in the Confirm message pass this test, the server returns a status of Success. If any of the addresses do not pass this test, the server returns a status of NotOnLink. If the server is unable to perform this test (for example, the server does not have information about prefixes on the link to which the client is connected) or there were no addresses in any of the IAs sent by the client, the server MUST NOT send a Reply to the client.",
+    "strict": "CONTRADICTED",
+    "recipient": "CONTRADICTED"
+  },
+  {
+    "source": "RFC 8415, section 18.3.3",
+    "query": "If the server is unable to perform this test, must the client send a Reply to the server?",
+    "evidence": "When the server receives a Confirm message, the server determines whether the addresses in the Confirm message are appropriate for the link to which the client is attached. If all of the addresses in the Confirm message pass this test, the server returns a status of Success. If any of the addresses do not pass this test, the server returns a status of NotOnLink. If the server is unable to perform this test (for example, the server does not have information about prefixes on the link to which the client is connected) or there were no addresses in any of the IAs sent by the client, the server MUST NOT send a Reply to the client.",
+    "strict": "CONTRADICTED",
+    "recipient": "INSUFFICIENT"
+  }
+]

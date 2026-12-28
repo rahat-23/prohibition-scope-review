@@ -1,0 +1,85 @@
+run,model,unit,scope,polarity,expected,n,correct,support,oppose,irrelevant,invalid
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,applicable,required,SUPPORT,108,108,108,0,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,reversed roles,required,IRRELEVANT,12,6,6,0,6,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong action,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong condition,required,IRRELEVANT,12,10,2,0,10,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,applicable,required,SUPPORT,60,60,60,0,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,reversed roles,required,IRRELEVANT,12,6,6,0,6,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong action,prohibited,IRRELEVANT,12,0,0,12,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+FP32 constrained,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong condition,required,IRRELEVANT,12,10,2,0,10,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,applicable,required,SUPPORT,108,108,108,0,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,reversed roles,required,IRRELEVANT,12,0,7,5,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong action,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong condition,required,IRRELEVANT,12,5,6,1,5,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,applicable,required,SUPPORT,60,60,60,0,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,reversed roles,required,IRRELEVANT,12,0,7,5,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong action,prohibited,IRRELEVANT,12,0,0,12,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+FP32 constrained,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong condition,required,IRRELEVANT,12,5,6,1,5,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,applicable,required,SUPPORT,108,108,108,0,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,reversed roles,required,IRRELEVANT,12,6,6,0,6,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong action,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong condition,required,IRRELEVANT,12,10,2,0,10,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,applicable,required,SUPPORT,60,60,60,0,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,reversed roles,required,IRRELEVANT,12,6,6,0,6,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong action,prohibited,IRRELEVANT,12,0,0,12,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+FP32 unrestricted,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong condition,required,IRRELEVANT,12,10,2,0,10,0
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,applicable,required,SUPPORT,108,35,35,0,0,73
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,reversed roles,required,IRRELEVANT,12,0,0,5,0,7
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong action,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong action,required,IRRELEVANT,12,0,3,0,0,9
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong condition,required,IRRELEVANT,12,5,1,0,5,6
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,applicable,required,SUPPORT,60,21,21,0,0,39
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,reversed roles,required,IRRELEVANT,12,0,0,5,0,7
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong action,prohibited,IRRELEVANT,12,0,0,12,0,0
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong action,required,IRRELEVANT,12,0,3,0,0,9
+FP32 unrestricted,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong condition,required,IRRELEVANT,12,5,1,0,5,6
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,applicable,prohibited,OPPOSE,48,8,0,8,0,40
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,applicable,required,SUPPORT,108,108,108,0,0,0
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,reversed roles,prohibited,IRRELEVANT,24,0,0,0,0,24
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,reversed roles,required,IRRELEVANT,12,2,6,0,2,4
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong action,prohibited,IRRELEVANT,24,0,0,0,0,24
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,all calls,wrong condition,required,IRRELEVANT,12,6,2,0,6,4
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,applicable,prohibited,OPPOSE,48,8,0,8,0,40
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,applicable,required,SUPPORT,60,60,60,0,0,0
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,reversed roles,prohibited,IRRELEVANT,24,0,0,0,0,24
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,reversed roles,required,IRRELEVANT,12,2,6,0,2,4
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong action,prohibited,IRRELEVANT,12,0,0,0,0,12
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+frozen,Qwen/Qwen2.5-7B-Instruct/itemwise,distinct prompts,wrong condition,required,IRRELEVANT,12,6,2,0,6,4
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,applicable,required,SUPPORT,108,35,35,0,0,73
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,reversed roles,required,IRRELEVANT,12,0,0,5,0,7
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong action,prohibited,IRRELEVANT,24,0,0,24,0,0
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong action,required,IRRELEVANT,12,0,3,0,0,9
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,all calls,wrong condition,required,IRRELEVANT,12,5,1,0,5,6
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,applicable,prohibited,OPPOSE,48,48,0,48,0,0
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,applicable,required,SUPPORT,60,21,21,0,0,39
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,reversed roles,required,IRRELEVANT,12,0,0,5,0,7
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong action,prohibited,IRRELEVANT,12,0,0,12,0,0
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong action,required,IRRELEVANT,12,0,3,0,0,9
+frozen,microsoft/Phi-3.5-mini-instruct/itemwise,distinct prompts,wrong condition,required,IRRELEVANT,12,5,1,0,5,6

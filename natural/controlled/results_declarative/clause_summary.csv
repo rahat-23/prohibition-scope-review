@@ -1,0 +1,15 @@
+unit,scope,polarity,expected,n,correct,support,oppose,irrelevant,invalid
+all calls,applicable,prohibited,OPPOSE,48,46,2,46,0,0
+all calls,applicable,required,SUPPORT,108,108,108,0,0,0
+all calls,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+all calls,reversed roles,required,IRRELEVANT,12,0,12,0,0,0
+all calls,wrong action,prohibited,IRRELEVANT,24,0,0,24,0,0
+all calls,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+all calls,wrong condition,required,IRRELEVANT,12,0,4,8,0,0
+distinct pairs,applicable,prohibited,OPPOSE,48,46,2,46,0,0
+distinct pairs,applicable,required,SUPPORT,60,60,60,0,0,0
+distinct pairs,reversed roles,prohibited,IRRELEVANT,24,0,0,24,0,0
+distinct pairs,reversed roles,required,IRRELEVANT,12,0,12,0,0,0
+distinct pairs,wrong action,prohibited,IRRELEVANT,12,0,0,12,0,0
+distinct pairs,wrong action,required,IRRELEVANT,12,0,12,0,0,0
+distinct pairs,wrong condition,required,IRRELEVANT,12,0,4,8,0,0

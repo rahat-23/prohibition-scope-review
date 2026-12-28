@@ -1,0 +1,13 @@
+pair|rfc|a|b|proposal_a|proposal_b|distinction
+T01|5389|8|9|The request must include the REALM from the error response.|The request must include the NONCE from the error response.|two attributes
+T02|5389|15|16|For IPv4, the address length must be 32 bits.|For IPv6, the address length must be 128 bits.|two address families
+T03|5389|0|1|The magic cookie field must hold 0x2112A442 in network byte order.|The message length must give the byte count excluding the 20-byte STUN header.|two header fields
+T04|9114|21|24|A server receiving PUSH_PROMISE must treat it as an H3_FRAME_UNEXPECTED connection error.|A client receiving MAX_PUSH_ID must treat it as an H3_FRAME_UNEXPECTED connection error.|frame and endpoint
+T05|9112|4|19|A client must include the Host field in every HTTP/1.1 request.|Clients without persistent connection support must include the close connection option in every request.|different request fields
+T06|4918|9|12|For PROPFIND, a client must supply a Depth header set to 0, 1 or infinity.|The body of a PROPPATCH request must include a propertyupdate XML element.|methods and required fields
+T07|4918|26|28|A server must retain the information supplied by the client in the owner element of a LOCK request.|When refreshing a LOCK, the server must disregard the Depth header.|owner element versus header
+T08|6121|4|5|The server must send a roster push to each interested resource.|The server must reply to the connected resource that submitted the roster set with a result IQ stanza.|two server messages
+T09|6121|3|9|In a roster push, the query element must have exactly one item element.|With roster versioning enabled, the server must send the updated roster version in every roster push.|item count versus version
+T10|7644|2|3|The filter string must form a valid filter expression.|The sortBy attribute must follow standard attribute notation.|two SCIM parameters
+T11|8621|14|24|The server must support messages whose headers use Email Address Internationalization.|During delivery, the server must strip Bcc header fields from the message.|internationalized headers versus Bcc removal
+T12|9111|1|3|On each use, a cache with no clock must revalidate stored responses.|A cache must disregard cache directives that it does not recognize.|response validation versus directive handling

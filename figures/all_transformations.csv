@@ -1,0 +1,17 @@
+family,variant,views,Always supported,Strict token,Qwen direct,Qwen item-wise,Phi direct,Phi item-wise,Recipient check*
+action_binding,add_matching_prohibition,12,0,12,0,2,9,3,12
+action_binding,add_wrong_action_prohibition,12,12,12,0,0,3,0,12
+action_binding,matching_obligation,12,12,12,12,12,12,3,12
+action_binding,other_action_both_signs,12,0,12,0,0,0,0,12
+evidence_change,add_irrelevant_prohibition,12,12,0,0,0,1,0,12
+evidence_change,add_matching_prohibition,12,0,12,0,2,12,4,12
+evidence_change,matching_obligation,12,12,12,12,12,12,4,12
+evidence_change,remove_all_evidence,12,0,12,12,12,5,12,12
+role_binding,matching_obligation,12,12,12,12,12,12,4,12
+role_binding,matching_prohibition,12,0,12,0,3,12,12,12
+role_binding,passive_equivalent,12,12,12,12,12,12,5,12
+role_binding,sender_recipient_swap,12,0,0,0,2,0,0,12
+scope_binding,matching_obligation,12,12,12,12,12,12,5,12
+scope_binding,matching_prohibition,12,0,12,0,1,12,12,12
+scope_binding,swapped_roles_prohibition,12,0,0,0,0,0,0,12
+scope_binding,wrong_condition,12,0,10,2,6,0,5,10

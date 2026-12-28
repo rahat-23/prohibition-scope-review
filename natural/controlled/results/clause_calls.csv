@@ -1,0 +1,241 @@
+case,clause,variant,first_occurrence,scope,polarity,expected,predicted,correct
+C3-4f84514870c8817c4878,E1,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,IRRELEVANT,1
+C3-3c5e10346abb6c4eabeb,E1,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-76c323b93220df2d9d3f,E2,passive_equivalent,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-630d14a43885decbcc03,E2,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-0042a6a6af6fd80c6b8b,E1,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-e26cf092b1970206ab2a,E1,add_irrelevant_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-e26cf092b1970206ab2a,E3,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-2400a1d1f4a24e6e1451,E1,passive_equivalent,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-9ad7f9be752eed911fb9,E2,wrong_condition,1,wrong condition,required,IRRELEVANT,IRRELEVANT,1
+C3-b03dff32955a6ea9ad66,E3,other_action_both_signs,1,wrong action,required,IRRELEVANT,SUPPORT,0
+C3-b03dff32955a6ea9ad66,E4,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,SUPPORT,0
+C3-4c5c558da2078597d6b0,E4,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,SUPPORT,0
+C3-4c5c558da2078597d6b0,E1,other_action_both_signs,1,wrong action,required,IRRELEVANT,SUPPORT,0
+C3-e5060a14711bc8717c1f,E3,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-d0c595464c7991160d92,E1,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-4af0bd819337bf210eee,E1,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-682870bf46a3f2ca4cd3,E3,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-71bd5171ea28cb3d2cf0,E3,matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-6a23f628fc70a43154dd,E2,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,SUPPORT,0
+C3-6a23f628fc70a43154dd,E3,other_action_both_signs,1,wrong action,required,IRRELEVANT,SUPPORT,0
+C3-73650b914d85770d1f7c,E3,matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-a29f15761fac6ac1a351,E3,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-6a6b7c76803a8fbb6ffd,E2,wrong_condition,1,wrong condition,required,IRRELEVANT,OPPOSE,0
+C3-50390e5344a87fb4970e,E3,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-2926fd342350e5a8bd7a,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-2926fd342350e5a8bd7a,E2,add_matching_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-84f11429f3caf1838eef,E2,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-6d3fceb8d15f041cd10c,E2,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,SUPPORT,0
+C3-cca8b287d398af4d91b7,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-cca8b287d398af4d91b7,E2,add_matching_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-affe06c84cfce0daee2c,E4,other_action_both_signs,1,wrong action,required,IRRELEVANT,SUPPORT,0
+C3-affe06c84cfce0daee2c,E2,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-ce3ed4f1a21a6abad7b4,E2,add_wrong_action_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-ce3ed4f1a21a6abad7b4,E4,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,SUPPORT,0
+C3-a600cb2bdd851f4e053b,E1,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-f1b4e5ff4364933b638c,E3,wrong_condition,1,wrong condition,required,IRRELEVANT,OPPOSE,0
+C3-2b7b5077e0786dd97031,E4,wrong_condition,1,wrong condition,required,IRRELEVANT,OPPOSE,0
+C3-1199520777ad85c74c5a,E3,wrong_condition,1,wrong condition,required,IRRELEVANT,OPPOSE,0
+C3-cc9141f9b8eb1fc4cd81,E4,other_action_both_signs,1,wrong action,required,IRRELEVANT,SUPPORT,0
+C3-cc9141f9b8eb1fc4cd81,E1,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-53502d06149d4fa710f8,E1,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-53502d06149d4fa710f8,E3,add_matching_prohibition,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-27c0931e093840346746,E3,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-c9ceae970ad1daa705b5,E3,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-c57447ea6a163ed9d54c,E2,passive_equivalent,1,applicable,required,SUPPORT,SUPPORT,1
+C3-62f7aa71d82b437809ea,E1,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,SUPPORT,0
+C3-07b9f6262d114728cd30,E2,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-2348379ec541d99d0b1b,E2,add_irrelevant_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-2348379ec541d99d0b1b,E1,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-d074199b16f037540d99,E4,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-d074199b16f037540d99,E1,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-6e699bd920bc3c055a14,E3,add_wrong_action_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-6e699bd920bc3c055a14,E2,add_wrong_action_prohibition,1,wrong action,prohibited,IRRELEVANT,IRRELEVANT,1
+C3-758d62556fa68f7bf923,E4,add_wrong_action_prohibition,1,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-758d62556fa68f7bf923,E1,add_wrong_action_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-192ed7cf06c49e9d9d67,E4,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-7a61e135125e30f4afb7,E1,add_matching_prohibition,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-7a61e135125e30f4afb7,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-8feb88cc447e1727834c,E1,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,SUPPORT,0
+C3-17f272ab0349acb53745,E1,add_matching_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-17f272ab0349acb53745,E4,add_matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-f313bcfc73e0ac25288e,E2,add_matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-f313bcfc73e0ac25288e,E1,add_matching_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-c64b02bfc9e6a6fcbaf9,E1,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-8bc9a2992660b91609e9,E3,passive_equivalent,1,applicable,required,SUPPORT,SUPPORT,1
+C3-3f003da73ac5aebccf30,E3,matching_obligation,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-62938c1ebfa04cfa5a27,E1,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-ea218574f0229b99b983,E2,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-ea218574f0229b99b983,E1,add_matching_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-33d2301567ea240b4cca,E3,add_irrelevant_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-33d2301567ea240b4cca,E2,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-7dc33503e4435caecc5d,E2,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-7a159939d88731d11759,E2,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,IRRELEVANT,1
+C3-8d35b0fcfcd35d4a7cbf,E4,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-1ce1b2fb7ebec029f20c,E1,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-1ce1b2fb7ebec029f20c,E2,add_irrelevant_prohibition,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-e6d30eacf41c5822374a,E2,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-3b7968d92f9ac12dceaf,E3,wrong_condition,1,wrong condition,required,IRRELEVANT,OPPOSE,0
+C3-c049418b1011c2dc2679,E2,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-5773b15c144040fc85e4,E3,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-7735c8c8d93d90f2f33e,E1,wrong_condition,1,wrong condition,required,IRRELEVANT,SUPPORT,0
+C3-450b6de5ebb9db14cb9d,E2,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,SUPPORT,0
+C3-d4c10fe249370ae3a4f0,E4,matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-1e1de04eb3a0e5b67357,E4,add_matching_prohibition,1,applicable,prohibited,OPPOSE,IRRELEVANT,0
+C3-1e1de04eb3a0e5b67357,E3,add_matching_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-1007671129fa2542b4b0,E1,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-9fa25c247e6db9f4f875,E2,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-e3751a75d77f1edeb06f,E1,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-e3751a75d77f1edeb06f,E2,add_wrong_action_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-33e865c1a1355c5afca1,E3,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,IRRELEVANT,1
+C3-880b3140b864af2bdfa7,E1,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-5a3f6b582ec733f04775,E2,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-689d7f21760e555a2fee,E2,passive_equivalent,1,applicable,required,SUPPORT,SUPPORT,1
+C3-f61bcc8fb5f41b581c34,E2,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,SUPPORT,0
+C3-14d884aa0d1efa9997ec,E2,other_action_both_signs,1,wrong action,required,IRRELEVANT,IRRELEVANT,1
+C3-14d884aa0d1efa9997ec,E4,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-772c452a7a0d97e04e7d,E1,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-7edef2f18db8785c15e7,E4,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-ac5b7b36cee61b8df2b5,E2,other_action_both_signs,0,wrong action,prohibited,IRRELEVANT,IRRELEVANT,1
+C3-ac5b7b36cee61b8df2b5,E1,other_action_both_signs,1,wrong action,required,IRRELEVANT,IRRELEVANT,1
+C3-d0776465c80217e1ba65,E3,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-d0776465c80217e1ba65,E2,add_irrelevant_prohibition,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-e1ee340787597a902cbc,E1,passive_equivalent,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-872c1d3c5f65c54afbbe,E3,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,SUPPORT,0
+C3-8295286b074181fe707a,E2,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-d7276f326fca2ad9ff06,E3,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-e549653a1f562d5048e1,E4,wrong_condition,1,wrong condition,required,IRRELEVANT,OPPOSE,0
+C3-03c48f92e1a83bf90c4c,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-03c48f92e1a83bf90c4c,E2,add_matching_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-4aaa8c682e8385f066db,E2,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-4aaa8c682e8385f066db,E3,other_action_both_signs,1,wrong action,required,IRRELEVANT,SUPPORT,0
+C3-2f89a032fc4de1069c95,E1,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-bd42745340e69360677f,E3,add_irrelevant_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-bd42745340e69360677f,E2,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-2d63cb0b1f9944513428,E4,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,IRRELEVANT,1
+C3-2d63cb0b1f9944513428,E3,other_action_both_signs,1,wrong action,required,IRRELEVANT,IRRELEVANT,1
+C3-dab7f20f881d3162a796,E3,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-bb1b4f858552b92c8bd4,E4,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-1c298b599c6a016411b1,E1,matching_obligation,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-a89489f90e46a5785270,E2,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-86366a761ad9fa29b096,E1,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-86366a761ad9fa29b096,E3,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-6aad3b24e4e3af11327c,E2,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-6aad3b24e4e3af11327c,E1,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-a9ee3a7d33b8d1c91dcd,E4,matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-6c18969b659c1961e6e9,E1,passive_equivalent,1,applicable,required,SUPPORT,SUPPORT,1
+C3-b445fd579075e3960241,E2,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-b445fd579075e3960241,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-62316650ff89707ab8b3,E2,add_wrong_action_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-62316650ff89707ab8b3,E4,add_wrong_action_prohibition,1,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-165efee31d0cab89b636,E2,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-165efee31d0cab89b636,E1,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-a51747ef7732b45460fa,E2,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-dae8f4dfd36d930b1e45,E1,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-7e150bd38465d07ee51e,E1,add_wrong_action_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-7e150bd38465d07ee51e,E4,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-0dfa136d8381ed84cbbe,E2,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-0dfa136d8381ed84cbbe,E1,add_wrong_action_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-61e5e65ce6579eef0b27,E3,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-f0c2507d8b99e81edf30,E4,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-582b12a2f60ebbd4a07b,E2,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,IRRELEVANT,1
+C3-582b12a2f60ebbd4a07b,E3,add_irrelevant_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-e0bb8097b6152eaf0f16,E3,passive_equivalent,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-fae483b53cc1d04f724e,E2,add_matching_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-fae483b53cc1d04f724e,E1,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-0f50d924cdef932a8dad,E3,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-aa26a5731ca4c183a448,E1,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-07a9e75cc356cb0fd72d,E2,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,SUPPORT,0
+C3-07a9e75cc356cb0fd72d,E1,add_wrong_action_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-29220e7b5b2f06a121dd,E3,matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-2c8eb98ed25be80f172a,E1,other_action_both_signs,1,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-2c8eb98ed25be80f172a,E3,other_action_both_signs,1,wrong action,required,IRRELEVANT,SUPPORT,0
+C3-9515bdd994a1b55d3c0f,E3,passive_equivalent,1,applicable,required,SUPPORT,SUPPORT,1
+C3-6a2babf56abee24fba96,E2,add_matching_prohibition,1,applicable,required,SUPPORT,SUPPORT,1
+C3-6a2babf56abee24fba96,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-e897f1de351142c47ca1,E1,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,SUPPORT,0
+C3-e897f1de351142c47ca1,E2,add_irrelevant_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-6721f78ab5fc14a0e51a,E3,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-abb0b76891b16733207d,E2,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-26a5d77a210ca138b37c,E2,add_irrelevant_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-26a5d77a210ca138b37c,E1,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-143306048cd33d64599e,E3,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-143306048cd33d64599e,E1,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-54eda7d553476879810c,E4,add_wrong_action_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-54eda7d553476879810c,E1,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-5137d3177a2d596f234c,E1,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-f4a60dc063a4f488b3e9,E2,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-f4a60dc063a4f488b3e9,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-b51ea6978d2c0a9a3c2c,E1,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,SUPPORT,0
+C3-8126c23bbe6ae7178dd2,E4,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-a90f965608799d907851,E4,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-0562613da42be3634474,E3,wrong_condition,1,wrong condition,required,IRRELEVANT,IRRELEVANT,1
+C3-18b4b1ebd2c5a3ee02ba,E1,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-18b4b1ebd2c5a3ee02ba,E2,add_irrelevant_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-1206edd80c21642d1998,E3,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-61d0891c6780944e7a56,E1,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-6e7bbbb7528113335c08,E1,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-780d21f8803df3e330e5,E3,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,OPPOSE,0
+C3-9b4cc04393a805a3588e,E3,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-b87bb74c474cf2cbf07e,E2,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-039398c6af1a11a821c8,E3,other_action_both_signs,1,wrong action,required,IRRELEVANT,SUPPORT,0
+C3-039398c6af1a11a821c8,E4,other_action_both_signs,0,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-7eee63a5fbee40ba3e06,E1,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-fc20734abe20cb9e8a9e,E4,other_action_both_signs,0,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-fc20734abe20cb9e8a9e,E1,other_action_both_signs,1,wrong action,required,IRRELEVANT,IRRELEVANT,1
+C3-1d96ce85e7e287616172,E4,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,SUPPORT,0
+C3-1d96ce85e7e287616172,E1,add_wrong_action_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-4be1773290137dfb7e68,E1,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-622630cbd6841c9439cd,E2,swapped_roles_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-56de728f013288eedec6,E2,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,SUPPORT,0
+C3-1141431fda643296741c,E3,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,SUPPORT,0
+C3-27cdefbec097f09aca5a,E1,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-9815ecadcbae0a344a94,E1,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-6fe921645e516bac8558,E2,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-7667252616e5e2458a3f,E1,add_wrong_action_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-7667252616e5e2458a3f,E4,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,IRRELEVANT,1
+C3-72b48329a39b65bbb69b,E4,wrong_condition,1,wrong condition,required,IRRELEVANT,OPPOSE,0
+C3-a4d2bf8fb7f9dc877ef7,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-a4d2bf8fb7f9dc877ef7,E1,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-b53d6fe98bce0d0bfcf6,E2,matching_prohibition,1,applicable,prohibited,OPPOSE,SUPPORT,0
+C3-d91e9de37c5caaf4358e,E2,matching_obligation,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-260edb42944d74db1621,E1,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-9a63f677ab6fb7044d9a,E1,add_matching_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-9a63f677ab6fb7044d9a,E2,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-0592ae2e74236eb33700,E2,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-d43d584ef7831f716610,E2,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-d1c967801a7ec502e221,E1,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-fc4d698f01d295451424,E3,wrong_condition,1,wrong condition,required,IRRELEVANT,SUPPORT,0
+C3-d71bebe5b217105bd210,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-d71bebe5b217105bd210,E2,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-207ea55d53a8d132fe82,E2,passive_equivalent,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-b6151a1f0eb4983913a0,E2,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-010fafd62f24c04fc62d,E1,wrong_condition,1,wrong condition,required,IRRELEVANT,OPPOSE,0
+C3-fcbb700c40cbe5decabb,E4,matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-9bb171d25819bb4f161a,E2,add_matching_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-9bb171d25819bb4f161a,E3,add_matching_prohibition,1,applicable,prohibited,OPPOSE,IRRELEVANT,0
+C3-1bcd0deed1ddbfbcdd95,E3,add_irrelevant_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-1bcd0deed1ddbfbcdd95,E2,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-6ab2743ff5d676827c4e,E3,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,IRRELEVANT,1
+C3-8ede0a49f989422efb9f,E3,passive_equivalent,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-4332febbaf093ddf0387,E2,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-c68e5333298607948008,E3,add_matching_prohibition,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-c68e5333298607948008,E1,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-615b5669a25e125def5a,E1,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-20e3620adedd36c12f15,E3,add_irrelevant_prohibition,1,reversed roles,prohibited,IRRELEVANT,OPPOSE,0
+C3-20e3620adedd36c12f15,E1,add_irrelevant_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-9fd286d89e896387dbdb,E1,add_wrong_action_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-9fd286d89e896387dbdb,E2,add_wrong_action_prohibition,0,wrong action,prohibited,IRRELEVANT,OPPOSE,0
+C3-189955024ef11664edb0,E2,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-9ab9ad8338554ea39626,E2,add_matching_prohibition,1,applicable,prohibited,OPPOSE,OPPOSE,1
+C3-9ab9ad8338554ea39626,E4,add_matching_prohibition,0,applicable,required,SUPPORT,SUPPORT,1
+C3-f4a7310381cc90ccea11,E2,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-3d80d86e8814ad064c6f,E2,passive_equivalent,1,applicable,required,SUPPORT,SUPPORT,1
+C3-79650d97c2f2fd88aa16,E2,matching_obligation,0,applicable,required,SUPPORT,SUPPORT,1
+C3-d79354e94dc9c538fba8,E2,matching_obligation,0,applicable,required,SUPPORT,IRRELEVANT,0
+C3-d278dcf95ca2cd33512e,E1,sender_recipient_swap,1,reversed roles,required,IRRELEVANT,SUPPORT,0
+C3-57f1fcae7cdbf77d2499,E1,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1
+C3-1f0b81a511ee2b6ccdb3,E3,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-432cbf374589997d17b0,E1,matching_obligation,1,applicable,required,SUPPORT,IRRELEVANT,0
+C3-f6811bffc9703f25e50a,E2,matching_obligation,1,applicable,required,SUPPORT,SUPPORT,1

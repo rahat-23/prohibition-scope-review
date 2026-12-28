@@ -1,0 +1,69 @@
+run,method,gold,n,correct,predicted
+fixed,Phi direct,CONFLICT,24,21,61
+fixed,Phi direct,CONTRADICTED,24,24,41
+fixed,Phi direct,INSUFFICIENT,60,5,5
+fixed,Phi direct,SUPPORTED,84,64,85
+fixed,Phi items,CONFLICT,24,24,60
+fixed,Phi items,CONTRADICTED,24,24,42
+fixed,Phi items,INSUFFICIENT,60,17,17
+fixed,Phi items,SUPPORTED,84,60,73
+fixed,Qwen direct,CONFLICT,24,0,0
+fixed,Qwen direct,CONTRADICTED,24,24,100
+fixed,Qwen direct,INSUFFICIENT,60,22,22
+fixed,Qwen direct,SUPPORTED,84,60,70
+fixed,Qwen items,CONFLICT,24,24,60
+fixed,Qwen items,CONTRADICTED,24,24,36
+fixed,Qwen items,INSUFFICIENT,60,28,28
+fixed,Qwen items,SUPPORTED,84,60,68
+free,Phi direct,CONFLICT,24,21,61
+free,Phi direct,CONTRADICTED,24,24,41
+free,Phi direct,INSUFFICIENT,60,5,5
+free,Phi direct,SUPPORTED,84,64,85
+free,Phi items,CONFLICT,24,7,17
+free,Phi items,CONTRADICTED,24,24,41
+free,Phi items,INSUFFICIENT,60,17,17
+free,Phi items,SUPPORTED,84,21,22
+free,Qwen direct,CONFLICT,24,0,0
+free,Qwen direct,CONTRADICTED,24,24,100
+free,Qwen direct,INSUFFICIENT,60,22,22
+free,Qwen direct,SUPPORTED,84,60,70
+free,Qwen items,CONFLICT,24,24,60
+free,Qwen items,CONTRADICTED,24,24,36
+free,Qwen items,INSUFFICIENT,60,28,28
+free,Qwen items,SUPPORTED,84,60,68
+initial,Phi direct,CONFLICT,24,21,61
+initial,Phi direct,CONTRADICTED,24,24,41
+initial,Phi direct,INSUFFICIENT,60,5,5
+initial,Phi direct,SUPPORTED,84,64,85
+initial,Phi items,CONFLICT,24,7,17
+initial,Phi items,CONTRADICTED,24,24,41
+initial,Phi items,INSUFFICIENT,60,17,17
+initial,Phi items,SUPPORTED,84,21,22
+initial,Qwen direct,CONFLICT,24,0,0
+initial,Qwen direct,CONTRADICTED,24,0,0
+initial,Qwen direct,INSUFFICIENT,60,14,14
+initial,Qwen direct,SUPPORTED,84,60,69
+initial,Qwen items,CONFLICT,24,4,4
+initial,Qwen items,CONTRADICTED,24,4,4
+initial,Qwen items,INSUFFICIENT,60,20,20
+initial,Qwen items,SUPPORTED,84,60,68
+initial,always_supported,CONFLICT,24,0,0
+initial,always_supported,CONTRADICTED,24,0,0
+initial,always_supported,INSUFFICIENT,60,0,0
+initial,always_supported,SUPPORTED,84,84,192
+initial,authored_grammar_reference,CONFLICT,24,24,24
+initial,authored_grammar_reference,CONTRADICTED,24,24,24
+initial,authored_grammar_reference,INSUFFICIENT,60,60,60
+initial,authored_grammar_reference,SUPPORTED,84,84,84
+initial,strict_token,CONFLICT,24,24,36
+initial,strict_token,CONTRADICTED,24,24,36
+initial,strict_token,INSUFFICIENT,60,34,34
+initial,strict_token,SUPPORTED,84,72,86
+posthoc,polarity_only,CONFLICT,24,24,60
+posthoc,polarity_only,CONTRADICTED,24,24,36
+posthoc,polarity_only,INSUFFICIENT,60,12,12
+posthoc,polarity_only,SUPPORTED,84,60,84
+posthoc,recipient,CONFLICT,24,24,24
+posthoc,recipient,CONTRADICTED,24,24,24
+posthoc,recipient,INSUFFICIENT,60,58,58
+posthoc,recipient,SUPPORTED,84,84,86

@@ -1,0 +1,2 @@
+method,correct,invalid,macro_F1,complete,paired_views,singletons,both,nonempty,empty,agreement_polarity
+DeBERTa NLI,92,0,46.9,0,28,64,0,8,12,115

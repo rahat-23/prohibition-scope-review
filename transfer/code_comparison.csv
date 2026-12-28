@@ -1,0 +1,5 @@
+view,forward,reverse,count
+alone,SUPPORTED,SUPPORTED,24
+aligned,CONFLICT,CONFLICT,18
+aligned,CONFLICT,CONTRADICTED,6
+compatible,SUPPORTED,SUPPORTED,24

@@ -1,0 +1,47 @@
+Blinded review of RFC queries
+
+Rows use archived labels. Columns use blinded co-author judgments.
+Unweighted Cohen kappa uses the two observed marginal distributions.
+All flagged items are retained in agreement estimates.
+
+All queries
+  Agreement 46/48 (95.8%), expected 50.0%, kappa 0.917
+  Both judgments match in 22/24 pairs. Context flags 4/48.
+      Key / blind      SUPPORTED   CONTRADICTED       CONFLICT   INSUFFICIENT
+        SUPPORTED             22              0              0              2
+     CONTRADICTED              0              0              0              0
+         CONFLICT              0              0              0              0
+     INSUFFICIENT              0              0              0             24
+
+Verbatim
+  Agreement 24/24 (100.0%), expected 50.0%, kappa 1.000
+  Both judgments match in 12/12 pairs. Context flags 0/24.
+      Key / blind      SUPPORTED   CONTRADICTED       CONFLICT   INSUFFICIENT
+        SUPPORTED             12              0              0              0
+     CONTRADICTED              0              0              0              0
+         CONFLICT              0              0              0              0
+     INSUFFICIENT              0              0              0             12
+
+Paraphrase
+  Agreement 22/24 (91.7%), expected 50.0%, kappa 0.833
+  Both judgments match in 10/12 pairs. Context flags 4/24.
+      Key / blind      SUPPORTED   CONTRADICTED       CONFLICT   INSUFFICIENT
+        SUPPORTED             10              0              0              2
+     CONTRADICTED              0              0              0              0
+         CONFLICT              0              0              0              0
+     INSUFFICIENT              0              0              0             12
+
+Paraphrase sensitivity with predictions held fixed
+  Exclusion removes both directions of each context-flagged pair.
+  ABSTAIN counts as a mismatch. Both directions must match to score a pair.
+  Reference        Rule         Original   Reversed   Combined   Pairs   Abstentions
+  Archived         strict        2/12      10/12      12/24      0/12     0
+  Archived         recipient     0/12      11/12      11/24      0/12     2
+  Blind            strict        4/12      10/12      14/24      2/12     0
+  Blind            recipient     2/12      11/12      13/24      2/12     2
+  Exclusion        strict        2/10       8/10      10/20      0/10     0
+  Exclusion        recipient     0/10       9/10       9/20      0/10     2
+
+Both flagged pairs have identical blinded verdicts in the two directions.
+A match on both members of either pair therefore does not show sensitivity
+to the direction of the duty. Only the two rules were evaluated on the paraphrases.

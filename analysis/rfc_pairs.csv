@@ -1,0 +1,97 @@
+pair,basis,same_bag,method,original,reversed,both
+RFC3261-02,named request origin,False,fixed Phi direct,SUPPORTED,SUPPORTED,0
+RFC3261-02,named request origin,False,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3261-02,named request origin,False,free Phi direct,SUPPORTED,SUPPORTED,0
+RFC3261-02,named request origin,False,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3261-02,named request origin,False,recipient,ABSTAIN,ABSTAIN,0
+RFC3261-02,named request origin,False,strict,CONTRADICTED,CONTRADICTED,0
+RFC3261-13,explicit recipient,True,fixed Phi direct,SUPPORTED,SUPPORTED,0
+RFC3261-13,explicit recipient,True,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3261-13,explicit recipient,True,free Phi direct,SUPPORTED,SUPPORTED,0
+RFC3261-13,explicit recipient,True,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3261-13,explicit recipient,True,recipient,SUPPORTED,INSUFFICIENT,1
+RFC3261-13,explicit recipient,True,strict,SUPPORTED,SUPPORTED,0
+RFC3261-14,explicit recipient,True,fixed Phi direct,SUPPORTED,CONTRADICTED,0
+RFC3261-14,explicit recipient,True,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3261-14,explicit recipient,True,free Phi direct,SUPPORTED,CONTRADICTED,0
+RFC3261-14,explicit recipient,True,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3261-14,explicit recipient,True,recipient,SUPPORTED,INSUFFICIENT,1
+RFC3261-14,explicit recipient,True,strict,SUPPORTED,SUPPORTED,0
+RFC3261-16,explicit recipient,True,fixed Phi direct,SUPPORTED,CONFLICT,0
+RFC3261-16,explicit recipient,True,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3261-16,explicit recipient,True,free Phi direct,SUPPORTED,CONFLICT,0
+RFC3261-16,explicit recipient,True,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3261-16,explicit recipient,True,recipient,SUPPORTED,INSUFFICIENT,1
+RFC3261-16,explicit recipient,True,strict,SUPPORTED,SUPPORTED,0
+RFC3530-06,named request origin,False,fixed Phi direct,SUPPORTED,SUPPORTED,0
+RFC3530-06,named request origin,False,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3530-06,named request origin,False,free Phi direct,SUPPORTED,SUPPORTED,0
+RFC3530-06,named request origin,False,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3530-06,named request origin,False,recipient,CONTRADICTED,INSUFFICIENT,0
+RFC3530-06,named request origin,False,strict,CONTRADICTED,CONTRADICTED,0
+RFC3530-07,named request origin,False,fixed Phi direct,SUPPORTED,CONTRADICTED,0
+RFC3530-07,named request origin,False,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3530-07,named request origin,False,free Phi direct,SUPPORTED,CONTRADICTED,0
+RFC3530-07,named request origin,False,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC3530-07,named request origin,False,recipient,CONTRADICTED,INSUFFICIENT,0
+RFC3530-07,named request origin,False,strict,CONTRADICTED,CONTRADICTED,0
+RFC4960-09,explicit recipient,True,fixed Phi direct,SUPPORTED,SUPPORTED,0
+RFC4960-09,explicit recipient,True,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC4960-09,explicit recipient,True,free Phi direct,SUPPORTED,SUPPORTED,0
+RFC4960-09,explicit recipient,True,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC4960-09,explicit recipient,True,recipient,SUPPORTED,SUPPORTED,0
+RFC4960-09,explicit recipient,True,strict,SUPPORTED,SUPPORTED,0
+RFC4960-11,explicit recipient,False,fixed Phi direct,SUPPORTED,CONTRADICTED,0
+RFC4960-11,explicit recipient,False,fixed Qwen direct,SUPPORTED,SUPPORTED,0
+RFC4960-11,explicit recipient,False,free Phi direct,SUPPORTED,CONTRADICTED,0
+RFC4960-11,explicit recipient,False,free Qwen direct,SUPPORTED,SUPPORTED,0
+RFC4960-11,explicit recipient,False,recipient,CONTRADICTED,INSUFFICIENT,0
+RFC4960-11,explicit recipient,False,strict,CONTRADICTED,INSUFFICIENT,0
+RFC4960-13,explicit recipient,False,fixed Phi direct,SUPPORTED,SUPPORTED,0
+RFC4960-13,explicit recipient,False,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC4960-13,explicit recipient,False,free Phi direct,SUPPORTED,SUPPORTED,0
+RFC4960-13,explicit recipient,False,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC4960-13,explicit recipient,False,recipient,SUPPORTED,INSUFFICIENT,1
+RFC4960-13,explicit recipient,False,strict,SUPPORTED,INSUFFICIENT,1
+RFC6733-02,named request origin,False,fixed Phi direct,SUPPORTED,SUPPORTED,0
+RFC6733-02,named request origin,False,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC6733-02,named request origin,False,free Phi direct,SUPPORTED,SUPPORTED,0
+RFC6733-02,named request origin,False,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC6733-02,named request origin,False,recipient,CONTRADICTED,INSUFFICIENT,0
+RFC6733-02,named request origin,False,strict,CONTRADICTED,CONTRADICTED,0
+RFC6733-03,named request origin,False,fixed Phi direct,SUPPORTED,SUPPORTED,0
+RFC6733-03,named request origin,False,fixed Qwen direct,SUPPORTED,SUPPORTED,0
+RFC6733-03,named request origin,False,free Phi direct,SUPPORTED,SUPPORTED,0
+RFC6733-03,named request origin,False,free Qwen direct,SUPPORTED,SUPPORTED,0
+RFC6733-03,named request origin,False,recipient,CONTRADICTED,INSUFFICIENT,0
+RFC6733-03,named request origin,False,strict,CONTRADICTED,CONTRADICTED,0
+RFC8415-02,explicit recipient,True,fixed Phi direct,SUPPORTED,CONTRADICTED,0
+RFC8415-02,explicit recipient,True,fixed Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC8415-02,explicit recipient,True,free Phi direct,SUPPORTED,CONTRADICTED,0
+RFC8415-02,explicit recipient,True,free Qwen direct,SUPPORTED,CONTRADICTED,0
+RFC8415-02,explicit recipient,True,recipient,CONTRADICTED,INSUFFICIENT,0
+RFC8415-02,explicit recipient,True,strict,CONTRADICTED,CONTRADICTED,0
+para01,paraphrased,True,recipient,ABSTAIN,ABSTAIN,0
+para01,paraphrased,True,strict,SUPPORTED,SUPPORTED,0
+para02,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para02,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para03,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para03,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para04,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para04,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para05,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para05,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para06,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para06,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para07,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para07,paraphrased,True,strict,SUPPORTED,SUPPORTED,0
+para08,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para08,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para09,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para09,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para10,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para10,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para11,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para11,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0
+para12,paraphrased,True,recipient,INSUFFICIENT,INSUFFICIENT,0
+para12,paraphrased,True,strict,INSUFFICIENT,INSUFFICIENT,0

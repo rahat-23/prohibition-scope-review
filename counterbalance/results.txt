@@ -1,0 +1,10 @@
+role strict 18 / 32 views; 4 / 16 pairs
+role recipient 32 / 32 views; 16 / 16 pairs
+condition strict 32 / 32 views; 16 / 16 pairs
+condition recipient 32 / 32 views; 16 / 16 pairs
+action strict 32 / 32 views; 16 / 16 pairs
+action recipient 32 / 32 views; 16 / 16 pairs
+evidence replacement strict 32 / 32 views; 16 / 16 pairs
+evidence replacement recipient 32 / 32 views; 16 / 16 pairs
+RFC strict 4 / 8 views; 0 / 4 pairs
+RFC recipient 5 / 8 views; 1 / 4 pairs
