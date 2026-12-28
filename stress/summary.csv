@@ -1,0 +1,8 @@
+subset,paired_rows,calls,contradiction,neutral,entailment,joint_correct,both_orders,flip,exact_set,exact_relations,isolated_any
+all,384,768,713,55,0,523,260,3,91,91,249
+00,96,192,191,1,0,1,0,1,9,9,9
+10,96,192,165,27,0,165,82,1,15,15,84
+01,96,192,165,27,0,165,82,1,18,18,83
+11,96,192,192,0,0,192,96,0,49,49,73
+same,192,384,383,1,0,289,144,1,70,70,133
+different,192,384,330,54,0,234,116,2,21,21,116

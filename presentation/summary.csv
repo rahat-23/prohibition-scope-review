@@ -1,0 +1,5 @@
+cell,assignment,verdict_order,letter_order,duties,alone_correct,conflicts_detected,compatible_correct,false_alerts,complete,pairs_complete
+FF,forward,forward,ABCD,24,24,24,24,0,24,12
+FR,forward,reverse,DCBA,24,24,24,24,0,24,12
+RF,reverse,forward,DCBA,24,24,24,24,0,24,12
+RR,reverse,reverse,ABCD,24,24,18,24,0,18,7

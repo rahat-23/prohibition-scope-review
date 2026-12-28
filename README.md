@@ -6,7 +6,7 @@ A review tool should flag a prohibition that conflicts with a requirement and le
 
 ## Quick start
 
-Download and extract the repository or clone it. From the folder containing this README, run the following command with Python 3.12. The default check uses only the standard library and works offline. Leave assertions enabled.
+Download and extract this repository or clone it to a writable directory. From the folder containing this README, run the following command with Python 3.12. The default check uses only the standard library and works offline. Leave assertions enabled.
 
     python reproduce.py
 
@@ -17,9 +17,36 @@ The last line should read **All requested checks passed. No model inference perf
 | Does the reviewer detect the conflict and preserve support? | 192 controlled views including 24 complete tests | [Triple scores](analysis/addition_summary.csv) |
 | Which clause caused the conflict alert? | Clause decisions and replay on controlled views | [Clause audit](clause_audit/clause_summary.csv) and [replay](analysis/replay.csv) |
 | Does a high ranking identify a genuine objection? | 36 duties paired with published prohibitions | [Ranking](natural/results/ranking_summary.csv) and [classification](natural/results/scores.csv) |
-| How sensitive is a direct verdict to the displayed response options? | 24 published duties and constructed prohibitions | [Qwen](transfer/qwen_summary.csv), [DeBERTa](transfer/summary.csv) and [code comparison](transfer/code_comparison.csv) |
+| How does a common cutoff affect independent clause decisions? | 36 duties from 18 pairs in 8 RFCs | [Threshold sensitivity](addenda/thresholds.csv) and [grouped results](addenda/groups.csv) |
+| Does the answer format change a direct verdict? | 24 published duties in four response formats | [All four Qwen formats](presentation/summary.csv), [paired changes](presentation/comparisons.csv) and [clause decisions](transfer/qwen_summary.csv) |
+| Which prohibitions apply in the specified operating state? | 48 synthetic duties from 12 transfer descriptions | [Conditional decisions](stress/summary.csv), [complete duties](stress/totals.csv) and [token control](stress/control.csv) |
 
-The last row is an exploratory follow-up. Its 216 Qwen decisions comprise 72 clause decisions and two sets of 72 direct verdicts. Switching both the label mapping and the display order changed six verdicts. The experiment cannot separate the two presentation effects.
+## Additional analyses
+
+The default command checks the following analyses offline. Each study reuses inputs across experimental conditions. The number of model calls exceeds the number of distinct requirements.
+
+### Section 6.4 · How the cutoff is chosen
+
+[Threshold analysis](addenda/README.md) compares ranking, independent binary decisions and the best joint count obtainable with hindsight. On 36 paraphrased duties DeBERTa ranked the applicable clause first 35 times. The cutoff trained on the other seven documents classified both clauses correctly for 20 duties. A single cutoff chosen on the entire evaluation set could achieve at most 22. Allowing one per document raised the in-sample maximum to 32. Only the held-out calculation tests transfer to an unseen document.
+
+### Section 7 · Four ways to present the verdicts
+
+The [answer format experiment](presentation/README.md) crosses the letter assigned to each verdict with the order of the four descriptions. The two added conditions supply 144 new direct calls on the same 72 inputs. In total there are 288 direct decisions and 72 clause decisions for Qwen in the affirmative follow-up.
+
+| Letter assignment | Verdict order | Complete duties | Complete source pairs |
+| --- | --- | ---: | ---: |
+| Original | Original | 24/24 | 12/12 |
+| Original | Reversed | 24/24 | 12/12 |
+| Reversed | Original | 24/24 | 12/12 |
+| Reversed | Reversed | 18/24 | 7/12 |
+
+All six changed verdicts moved from Conflict to Contradicted. Changing either factor alone also reverses the displayed letter sequence, so these outcomes cannot establish a general preference for a particular letter or position.
+
+### Section 8 · Zero, one or two applicable prohibitions
+
+The [conditional test](stress/README.md) uses 384 single-clause and 768 paired inputs for DeBERTa. The reference set follows from the two component states in each generated duty. When neither prohibition applied, the model predicted contradiction in 191 of 192 repeated presentations. See the [generator](stress/generate.py), [per-case results](stress/scores.csv) and [separate check using the rendered text](stress/parse_check.py).
+
+The additional studies use no new human judgments. They describe controlled cases and selected specifications. Their proportions do not estimate the prevalence of false alerts in deployed systems.
 
 ## Optional checks
 
@@ -34,7 +61,7 @@ For the two studies using published prohibitions and affirmative requirements, u
 
 The six earlier texts are omitted from the public files. The protocol option verifies their digests, reconstructs the 61-candidate screen and matches the DHCP excerpt to its source. See [protocol selection](probes/protocol/README.md).
 
-The public release includes grouped author assessments for the [48 affirmative queries](review/README.md) and [72 duty–prohibition comparisons](review72/README.md). Original response forms, comments, item-level author records and personal correspondence are excluded. The grouped checks reproduce reported agreement and sensitivity results. They cannot independently authenticate the private forms.
+This repository includes grouped author assessments for the [48 affirmative queries](review/README.md) and [72 duty–prohibition comparisons](review72/README.md). Original response forms, comments, item-level author records and personal correspondence are excluded. The grouped checks reproduce reported agreement and sensitivity results. They cannot independently authenticate the private forms.
 
 ## Inference and archived notebooks
 
@@ -53,7 +80,7 @@ Run the following commands in this directory to export a shuffled file with no r
 
 ## Reproduce the controlled experiment and affirmative probes
 
-Keep the nested result archives intact in a writable working copy. Run these commands from the directory containing this README. The checks require Python 3.10 or later with assertions enabled. They use the standard library and do not need network access, a GPU or downloaded model weights. The scripts regenerate the derived data and preserve the source archives.
+Keep the nested result archives intact in a writable working copy. Run these commands from the directory containing this README. The checks require Python 3.12 with assertions enabled. They use the standard library and do not need network access, a GPU or downloaded model weights. The scripts regenerate the derived data and preserve the source archives.
 
     python verify.py
     python verify_frozen.py
@@ -64,6 +91,10 @@ Keep the nested result archives intact in a writable working copy. Run these com
     python sensitivity.py
     python transfer/verify.py
     python transfer/verify_qwen_transfer.py
+    python presentation/verify.py
+    python stress/check.py
+    python stress/control.py
+    python stress/parse_check.py
     python check_results.py
 
 After analyze.py, run the following with Matplotlib installed to rebuild the two vector figures in journal_figures/.
@@ -86,8 +117,9 @@ Run these commands after the preceding checks. Python 3.12 and the standard libr
     python compare.py
     python check_aggregation.py
     cd ../..
+    python addenda/scores.py
 
-DeBERTa was evaluated on 480 controlled inputs in two formats, 216 inputs starting from published prohibitions and 72 inputs starting from published affirmative requirements. Qwen CPU runs cover 108 inputs starting from published prohibitions and 216 additional reviews of originally affirmative requirements (72 clause decisions and two sets of 72 direct decisions). The two direct codes repeat the same comparisons. See transfer/README.md for the protocol and reconstruction instructions. Each evaluation is one model input. Related clauses, controls and variants recur across inputs. Reconstructing source texts and repeating inference are separate operations documented in natural/README.md. The authors independently assessed 72 comparisons between paraphrased duties and published prohibitions after extension scoring. Grouped results and checks are in review72/. These comparisons are separate from the 72 controlled views used by the reusable scorer, and from the 48 earlier affirmative queries in review/.
+In natural/ and transfer/, DeBERTa was evaluated on 480 controlled inputs in two formats, 216 inputs starting from published prohibitions and 72 inputs starting from published affirmative requirements. Qwen CPU runs in those directories cover 108 inputs starting from published prohibitions and 216 additional reviews of originally affirmative requirements (72 clause decisions and two sets of 72 direct decisions). The two direct codes repeat the same comparisons. The remaining 144 Qwen calls are in presentation/, and the separate 1,152 DeBERTa calls on generated conditions are in stress/. See transfer/README.md for the protocol and reconstruction instructions. Each evaluation is one model input. Related clauses, controls and variants recur across inputs. Reconstructing source texts and repeating inference are separate operations documented in natural/README.md. The authors independently assessed 72 comparisons between paraphrased duties and published prohibitions after extension scoring. Grouped results and checks are in review72/. These comparisons are separate from the 72 controlled views used by the reusable scorer, and from the 48 earlier affirmative queries in review/.
 
 ## How the manuscript maps to the data
 
@@ -102,14 +134,19 @@ DeBERTa was evaluated on 480 controlled inputs in two formats, 216 inputs starti
 - For the additional DeBERTa rows in Tables 3 and 6 see natural/controlled/results/ and natural/controlled/results_declarative/, specifically addition_summary.csv and methods.csv. The case-level change analysis uses paired_frames.csv and compatible_clauses.csv in natural/controlled/.
 - Table 7 uses natural/results/scores.csv. The unit is the proposed duty, except in the Pair column. Figure 3 uses natural/results/ranking_check.csv, decisions.csv and the ordering in natural/anchors.csv. The sample is purposive. The construction key was prepared with AI assistance before scoring. Each author independently matched it on all 72 comparisons involving paraphrased duties and published prohibitions. The author assessment did not cover the literal versions or counterfactual affirmative controls. The joint distribution of model successes and shared objections by document is a retrospective comparison reproduced by review72/verify.py. The Qwen CPU configuration is also used for the separate follow-up in Table 8.
 - The rank-conditioned error breakdown and four exclusion checks in Section 6.4 use sensitivity.py. Use --inputs PATH to validate the lexical screen against reconstructed paraphrase.jsonl.
-- Table 8 uses transfer/summary.csv and transfer/decisions.csv for DeBERTa, and transfer/qwen_summary.csv and transfer/qwen_decisions.csv for Qwen. The two letter codes are cross-tabulated in transfer/code_comparison.csv. The 24 affirmative requirements in this analysis are separate from the earlier queries in the appendix. The models, construction control and supporting source metadata are explained in transfer/README.md.
-- Table 9 uses analysis/rfc_pairs.csv. The verbatim queries and their reversals have RFC identifiers. The paraphrase identifiers para01 through para12 follow the order of fresh/input.json. The review/ directory supplies the task instructions, grouped counts and agreement analysis. See review/results.txt for the full cross-tabulation, context flags and sensitivity analysis. The source-based reference key remains unchanged. This directory concerns the 48 affirmative protocol queries only.
+- Table 8 uses transfer/summary.csv and transfer/decisions.csv for DeBERTa, and transfer/qwen_summary.csv and transfer/qwen_decisions.csv for Qwen. The original two letter codes are cross-tabulated in transfer/code_comparison.csv. All four formats are recomputed in presentation/summary.csv. The 24 affirmative requirements in this analysis are separate from the earlier queries in the appendix. The models, construction control and supporting source metadata are explained in transfer/README.md.
+- Table 9 and Section 8 use stress/summary.csv, stress/totals.csv and stress/control.csv. The finite-state reference labels come from the generator. The two premise orders are repeated presentations. See stress/parse_check.py for both order comparisons on the rendered text.
+- Table 10 uses analysis/rfc_pairs.csv. The verbatim queries and their reversals have RFC identifiers. The paraphrase identifiers para01 through para12 follow the order of fresh/input.json. The review/ directory supplies the task instructions, grouped counts and agreement analysis. See review/results.txt for the full cross-tabulation, context flags and sensitivity analysis. The source-based reference key remains unchanged. This directory concerns the 48 affirmative protocol queries only.
 - The DHCPv6 example in analysis/worked_example.json is an illustration outside the aggregate results. The four-pair pilot in analysis/balance.csv reuses one TURN pair and is separate from the other protocol samples. The [six-document screen](probes/protocol/) includes the retained evidence, reverse queries and decision codes.
 
-## Provenance and limitations
+## Version and provenance
+
+The [earlier snapshot](https://github.com/rahat-23/prohibition-scope-review/tree/ba09936c3e5f1e371a4392e258fe8e30ae840198) precedes the threshold, answer-format and operating-state extensions. For a reproducible citation, use the permanent link to the specific commit you evaluated. The package includes [citation metadata](CITATION.cff) and [SHA-256 checksums](SHA256SUMS) for all other files.
+
+### Limitations
 
 The [controlled experiment](frozen/) includes the generator, prompts, test decisions and aggregate results. The initial FP16 parser check uses exact-match indicators and distinct label hits. Free-form FP16 continuations are excluded. See [the data dictionary](frozen/README.md). The paired/ directory contains the FP32 notebook and archived controlled and RFC responses with environment records. Exact_Prompts.txt gives the original model instructions. The additional CPU instructions are in natural/extension_system.txt and natural/extension_instruction.txt. The two FP32 arms use the same quantized model revisions and differ in permitted continuations. The initial implementation also differs in computation, software and generation path. Only transcript counts are available for the initial direct RFC model run. The FP32 repeat has saved calls.
 
-The original experiment predates the triple scoring, representation bounds, diagnostic replay and blinded co-author comparison. Those retrospective calculations use stored model calls. The additional inference runs in natural/ and transfer/ are separate. Earlier probes and plots are retained under probes/, figures/ and S1_Additional_Diagnostics.pdf for provenance. Their internal numbering belongs to those materials. The grouped results of a blinded co-author assessment of 48 queries are documented in review/. The author assessment of the newer paraphrased comparisons is documented separately in review72/. The manuscript describes AI assistance.
+The original experiment predates the triple scoring, representation bounds, diagnostic replay and blinded co-author comparison. Those retrospective calculations use stored model calls. The additional inference runs in natural/, transfer/, presentation/ and stress/ are separate. Earlier probes and plots are retained under probes/, figures/ and S1_Additional_Diagnostics.pdf for provenance. Their internal numbering belongs to those materials. The grouped results of a blinded co-author assessment of 48 queries are documented in review/. The author assessment of the newer paraphrased comparisons is documented separately in review72/. The manuscript describes AI assistance with data preparation, code, analysis and writing.
 
 Source standards and third-party materials retain their original terms. The judgments and authored alterations are research annotations. Refer to the relevant RFC edition for the normative specification.

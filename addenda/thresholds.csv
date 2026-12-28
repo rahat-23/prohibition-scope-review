@@ -1,0 +1,3 @@
+metric,rank,held,observed,rank_whole_pairs,held_whole_pairs,global_maximum,rfc_maximum,pair_maximum,anchor_maximum
+NLI contradiction probability,35,20,19,17,7,22,32,35,35
+Jaccard,36,23,24,18,11,28,33,36,36

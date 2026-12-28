@@ -1,0 +1,7 @@
+changed_factor,first,second,changed_views,alone_changed,aligned_changed,compatible_changed,changed_duties,both_complete,lost_complete,gained_complete,neither_complete
+verdict_order,FF,FR,0,0,0,0,0,24,0,0,0
+verdict_order,RF,RR,6,0,6,0,6,18,6,0,0
+assignment,FF,RF,0,0,0,0,0,24,0,0,0
+assignment,FR,RR,6,0,6,0,6,18,6,0,0
+both,FF,RR,6,0,6,0,6,18,6,0,0
+both,FR,RF,0,0,0,0,0,24,0,0,0

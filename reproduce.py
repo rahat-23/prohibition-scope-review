@@ -52,6 +52,11 @@ def main():
         run('sensitivity.py')
         run('transfer/verify.py')
         run('transfer/verify_qwen_transfer.py')
+        run('presentation/verify.py')
+        run('addenda/scores.py')
+        run('stress/check.py')
+        run('stress/control.py')
+        run('stress/parse_check.py')
         if args.sources:
             target=folder/'sources'
             target.mkdir()
@@ -68,6 +73,7 @@ def main():
             run('transfer/verify.py','--inputs',folder/'test/clause.jsonl')
             run('transfer/direct_inputs.py',folder/'test')
             run('transfer/verify_qwen_transfer.py','--inputs',folder/'test')
+            run('presentation/verify.py','--inputs',folder/'test')
             run('natural/verify_qwen.py',folder/'test/clause.jsonl',root/'transfer/clause')
         if args.protocol_sources:
             run('probes/protocol/verify_sources.py',args.protocol_sources.resolve())

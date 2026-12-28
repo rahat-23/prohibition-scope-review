@@ -1,0 +1,127 @@
+metric,scope,unit,n,maximum,rank,held,example_cutoff
+NLI contradiction probability,global,all,36,22,35,20,0.9956934485871517
+NLI contradiction probability,rfc,4791,2,2,2,2,0.9984354855118335
+NLI contradiction probability,rfc,4918,6,4,5,3,0.9965193389398181
+NLI contradiction probability,rfc,5228,2,2,2,1,0.9988904921941332
+NLI contradiction probability,rfc,6121,6,6,6,0,0.9992794067860876
+NLI contradiction probability,rfc,7950,6,4,6,3,0.9973331544591195
+NLI contradiction probability,rfc,9111,4,4,4,3,0.8392414576860941
+NLI contradiction probability,rfc,9112,4,4,4,3,0.718188506725503
+NLI contradiction probability,rfc,9114,6,6,6,5,0.9889608696450232
+NLI contradiction probability,pair,P11,2,2,2,2,0.9984354855118335
+NLI contradiction probability,pair,P08,2,2,2,1,0.9967468384414583
+NLI contradiction probability,pair,P09,2,1,1,0,0.3149208870903116
+NLI contradiction probability,pair,P10,2,2,2,2,0.9965193389398181
+NLI contradiction probability,pair,P18,2,2,2,1,0.9988904921941332
+NLI contradiction probability,pair,P15,2,2,2,0,0.9992794067860876
+NLI contradiction probability,pair,P16,2,2,2,0,0.9995308911869325
+NLI contradiction probability,pair,P17,2,2,2,0,0.9996950131023798
+NLI contradiction probability,pair,P12,2,2,2,2,0.9973331544591195
+NLI contradiction probability,pair,P13,2,2,2,0,0.45656462261024133
+NLI contradiction probability,pair,P14,2,2,2,1,0.9988671068971177
+NLI contradiction probability,pair,P01,2,2,2,2,0.9986148666465213
+NLI contradiction probability,pair,P02,2,2,2,1,0.8392414576860941
+NLI contradiction probability,pair,P03,2,2,2,2,0.9978593314230828
+NLI contradiction probability,pair,P04,2,2,2,1,0.718188506725503
+NLI contradiction probability,pair,P05,2,2,2,2,0.9970117185244631
+NLI contradiction probability,pair,P06,2,2,2,1,0.9889608696450232
+NLI contradiction probability,pair,P07,2,2,2,2,0.9979132611533372
+NLI contradiction probability,anchor,4791-04,1,1,1,1,0.9984354855118335
+NLI contradiction probability,anchor,4791-10,1,1,1,1,0.999266943549834
+NLI contradiction probability,anchor,4918-09,1,1,1,0,0.9995636773378791
+NLI contradiction probability,anchor,4918-10,1,1,1,1,0.9967468384414583
+NLI contradiction probability,anchor,4918-20,1,1,1,0,0.3149208870903116
+NLI contradiction probability,anchor,4918-26,1,0,0,0,0.0
+NLI contradiction probability,anchor,4918-05,1,1,1,1,0.999540952253402
+NLI contradiction probability,anchor,4918-11,1,1,1,1,0.9965193389398181
+NLI contradiction probability,anchor,5228-02,1,1,1,1,0.9988904921941332
+NLI contradiction probability,anchor,5228-04,1,1,1,0,0.9993597627358222
+NLI contradiction probability,anchor,6121-26,1,1,1,0,0.9993246874953836
+NLI contradiction probability,anchor,6121-29,1,1,1,0,0.9992794067860876
+NLI contradiction probability,anchor,6121-27,1,1,1,0,0.9995308911869325
+NLI contradiction probability,anchor,6121-28,1,1,1,0,0.9995718909226343
+NLI contradiction probability,anchor,6121-31,1,1,1,0,0.9996950131023798
+NLI contradiction probability,anchor,6121-32,1,1,1,0,0.9996990397176605
+NLI contradiction probability,anchor,7950-20,1,1,1,1,0.9974558875797906
+NLI contradiction probability,anchor,7950-21,1,1,1,1,0.9973331544591195
+NLI contradiction probability,anchor,7950-23,1,1,1,0,0.4668465994046368
+NLI contradiction probability,anchor,7950-25,1,1,1,0,0.45656462261024133
+NLI contradiction probability,anchor,7950-29,1,1,1,0,0.999482488561712
+NLI contradiction probability,anchor,7950-33,1,1,1,1,0.9988671068971177
+NLI contradiction probability,anchor,9111-04,1,1,1,1,0.9995612894343076
+NLI contradiction probability,anchor,9111-07,1,1,1,1,0.9986148666465213
+NLI contradiction probability,anchor,9111-12,1,1,1,0,0.8392414576860941
+NLI contradiction probability,anchor,9111-34,1,1,1,1,0.9956934485871517
+NLI contradiction probability,anchor,9112-04,1,1,1,1,0.9985018308920272
+NLI contradiction probability,anchor,9112-11,1,1,1,1,0.9978593314230828
+NLI contradiction probability,anchor,9112-02,1,1,1,0,0.718188506725503
+NLI contradiction probability,anchor,9112-03,1,1,1,1,0.9997562516471077
+NLI contradiction probability,anchor,9114-39,1,1,1,1,0.998460014872791
+NLI contradiction probability,anchor,9114-40,1,1,1,1,0.9970117185244631
+NLI contradiction probability,anchor,9114-07,1,1,1,1,0.9987116797703086
+NLI contradiction probability,anchor,9114-38,1,1,1,0,0.9889608696450232
+NLI contradiction probability,anchor,9114-15,1,1,1,1,0.9994687165281172
+NLI contradiction probability,anchor,9114-30,1,1,1,1,0.9979132611533372
+Jaccard,global,all,36,28,36,23,0.263157894737
+Jaccard,rfc,4791,2,2,2,2,0.333333333333
+Jaccard,rfc,4918,6,5,6,4,0.529411764706
+Jaccard,rfc,5228,2,2,2,2,0.421052631579
+Jaccard,rfc,6121,6,6,6,2,0.263157894737
+Jaccard,rfc,7950,6,4,6,0,0.4
+Jaccard,rfc,9111,4,4,4,4,0.333333333333
+Jaccard,rfc,9112,4,4,4,3,0.321428571429
+Jaccard,rfc,9114,6,6,6,6,0.454545454545
+Jaccard,pair,P11,2,2,2,2,0.333333333333
+Jaccard,pair,P08,2,2,2,2,0.529411764706
+Jaccard,pair,P09,2,2,2,0,0.55
+Jaccard,pair,P10,2,2,2,2,0.384615384615
+Jaccard,pair,P18,2,2,2,2,0.421052631579
+Jaccard,pair,P15,2,2,2,2,0.333333333333
+Jaccard,pair,P16,2,2,2,0,0.277777777778
+Jaccard,pair,P17,2,2,2,0,0.263157894737
+Jaccard,pair,P12,2,2,2,0,0.4
+Jaccard,pair,P13,2,2,2,0,0.588235294118
+Jaccard,pair,P14,2,2,2,0,0.411764705882
+Jaccard,pair,P01,2,2,2,2,0.333333333333
+Jaccard,pair,P02,2,2,2,2,0.478260869565
+Jaccard,pair,P03,2,2,2,1,0.631578947368
+Jaccard,pair,P04,2,2,2,2,0.321428571429
+Jaccard,pair,P05,2,2,2,2,0.454545454545
+Jaccard,pair,P06,2,2,2,2,0.478260869565
+Jaccard,pair,P07,2,2,2,2,0.6
+Jaccard,anchor,4791-04,1,1,1,1,0.5
+Jaccard,anchor,4791-10,1,1,1,1,0.333333333333
+Jaccard,anchor,4918-09,1,1,1,1,0.533333333333
+Jaccard,anchor,4918-10,1,1,1,1,0.529411764706
+Jaccard,anchor,4918-20,1,1,1,0,0.55
+Jaccard,anchor,4918-26,1,1,1,0,0.55
+Jaccard,anchor,4918-05,1,1,1,1,0.384615384615
+Jaccard,anchor,4918-11,1,1,1,1,0.538461538462
+Jaccard,anchor,5228-02,1,1,1,1,0.421052631579
+Jaccard,anchor,5228-04,1,1,1,1,0.434782608696
+Jaccard,anchor,6121-26,1,1,1,1,0.333333333333
+Jaccard,anchor,6121-29,1,1,1,1,0.333333333333
+Jaccard,anchor,6121-27,1,1,1,0,0.277777777778
+Jaccard,anchor,6121-28,1,1,1,0,0.277777777778
+Jaccard,anchor,6121-31,1,1,1,0,0.263157894737
+Jaccard,anchor,6121-32,1,1,1,0,0.263157894737
+Jaccard,anchor,7950-20,1,1,1,0,0.4
+Jaccard,anchor,7950-21,1,1,1,0,0.4
+Jaccard,anchor,7950-23,1,1,1,0,0.647058823529
+Jaccard,anchor,7950-25,1,1,1,0,0.588235294118
+Jaccard,anchor,7950-29,1,1,1,0,0.411764705882
+Jaccard,anchor,7950-33,1,1,1,0,0.538461538462
+Jaccard,anchor,9111-04,1,1,1,1,0.333333333333
+Jaccard,anchor,9111-07,1,1,1,1,0.7
+Jaccard,anchor,9111-12,1,1,1,1,0.478260869565
+Jaccard,anchor,9111-34,1,1,1,1,0.53125
+Jaccard,anchor,9112-04,1,1,1,1,0.6875
+Jaccard,anchor,9112-11,1,1,1,0,0.631578947368
+Jaccard,anchor,9112-02,1,1,1,1,0.321428571429
+Jaccard,anchor,9112-03,1,1,1,1,0.611111111111
+Jaccard,anchor,9114-39,1,1,1,1,0.454545454545
+Jaccard,anchor,9114-40,1,1,1,1,0.461538461538
+Jaccard,anchor,9114-07,1,1,1,1,0.526315789474
+Jaccard,anchor,9114-38,1,1,1,1,0.478260869565
+Jaccard,anchor,9114-15,1,1,1,1,0.777777777778
+Jaccard,anchor,9114-30,1,1,1,1,0.6
